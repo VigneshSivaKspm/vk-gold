@@ -249,6 +249,17 @@ input[type="range"].vk-slider::-moz-range-thumb {
 .hero-float { animation: vkFloat 5.5s ease-in-out infinite; }
 .hero-float-down { animation: vkFloatDown 6.2s ease-in-out infinite; }
 .hero-bob { animation: vkBob 1.8s ease-in-out infinite; }
+
+/* Sparkle icon: each shape twinkles around its own centre, small ones out of phase */
+@keyframes vkTwinkle {
+  50% { opacity: 0.35; transform: scale(0.65) rotate(-12deg); }
+}
+.icon-twinkle > * {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vkTwinkle 1.6s ease-in-out infinite;
+}
+.icon-twinkle > :nth-child(n + 2) { animation-delay: -0.8s; }
 .hero-draw {
   stroke-dasharray: 1;
   animation: vkDraw 1.4s var(--ease-editorial) 0.3s backwards;

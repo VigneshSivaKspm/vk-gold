@@ -24,7 +24,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
           {/* Left Editorial Column */}
           <div className="lg:col-span-6">
             <div style={{ "--stagger": 0 } as CSSProperties} className="hero-in inline-flex items-center gap-2 rounded-full border border-[#D5930F]/50 bg-[#F8F2E7] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#4A2F04]">
-              <Sparkles className="h-3.5 w-3.5 text-[#8B5A03]" aria-hidden="true" />
+              <Sparkles className="icon-twinkle h-3.5 w-3.5 shrink-0 text-[#8B5A03]" aria-hidden="true" />
               <span>{t.eyebrow}</span>
             </div>
 
