@@ -16,11 +16,9 @@ export function ContactPageView({ locale }: { locale: Locale }) {
 
   const phoneHref = getPhoneHref();
   const emailHref = getEmailHref();
-  const whatsappUrl = getWhatsappUrl(locale);
-  const officeAddress =
-    locale === "ta" ? brandConfig.officeAddressTa : brandConfig.officeAddressEn;
-  const businessHours =
-    locale === "ta" ? brandConfig.businessHoursTa : brandConfig.businessHoursEn;
+  const whatsappUrl = getWhatsappUrl();
+  const officeAddress = brandConfig.officeAddress;
+  const businessHours = brandConfig.businessHours;
 
   const hasChannels = Boolean(
     phoneHref || emailHref || whatsappUrl || officeAddress || businessHours,

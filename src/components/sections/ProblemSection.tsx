@@ -106,7 +106,7 @@ export function ProblemSection({ locale }: { locale: Locale }) {
                     <div className="mt-3 space-y-2.5">
                       <div className="flex items-center gap-3">
                         <span className="w-24 shrink-0 text-[11px] font-medium text-[#5E5751]">
-                          {locale === "ta" ? "பழைய நிலை" : "Unreviewed"}
+                          Unreviewed
                         </span>
                         <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-[#F8F2E7]">
                           <div className="h-full w-4/5 rounded-full bg-[#7F5305]/70" />

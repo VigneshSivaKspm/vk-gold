@@ -1,10 +1,4 @@
 import "@testing-library/jest-dom/vitest";
-import { registerDictionary } from "./src/i18n";
-import { enDictionary } from "./src/i18n/en";
-import { taDictionary } from "./src/i18n/ta";
-
-registerDictionary("en", enDictionary);
-registerDictionary("ta", taDictionary);
 
 if (typeof window !== "undefined") {
   if (typeof window.matchMedia !== "function") {

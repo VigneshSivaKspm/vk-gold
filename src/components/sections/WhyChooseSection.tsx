@@ -90,7 +90,7 @@ export function WhyChooseSection({ locale }: { locale: Locale }) {
                     {isFullWidthBanner && (
                       <div className="hidden items-center gap-2 rounded-2xl border border-[#D5930F]/35 bg-[#FFFCF5] px-4 py-3 text-xs font-semibold text-[#4A2F04] lg:flex">
                         <span className="h-2 w-2 rounded-full bg-[#126E47]" />
-                        <span>English & தமிழ் Consultation</span>
+                        <span>Dedicated Consultation Support</span>
                       </div>
                     )}
                   </div>

@@ -43,9 +43,6 @@ export const enDictionary: SiteDictionary = {
     skipToContent: "Skip to main content",
     openMenu: "Open navigation menu",
     closeMenu: "Close navigation menu",
-    languageLabel: "Language",
-    switchToEn: "English",
-    switchToTa: "தமிழ்",
     backToTop: "Back to top",
   },
   home: {
@@ -57,7 +54,6 @@ export const enDictionary: SiteDictionary = {
         "Discover a smarter way to redeem your existing pledged gold, explore better gold loan terms, and access eligible additional cash with VK GOLD.",
       primaryCta: "Check Your Gold Loan Benefits",
       secondaryCta: "Talk to Our Experts",
-      secondaryBrandLine: "உங்கள் தங்கத்திற்கு அதிக மதிப்பு, குறைந்த வட்டி!",
       scrollPrompt: "Scroll to explore the redemption journey",
       artwork: {
         pledgedTitle: "Existing Pledged Gold",
@@ -379,9 +375,8 @@ export const enDictionary: SiteDictionary = {
         {
           id: "convenient-consultation",
           title: "Convenient Consultation",
-          description:
-            "Request guidance in English or Tamil at a time slot that fits your schedule.",
-          accentLabel: "Bilingual Support",
+          description: "Request guidance at a time slot that fits your schedule.",
+          accentLabel: "Flexible Scheduling",
         },
         {
           id: "value-exploration",
@@ -605,7 +600,10 @@ export const enDictionary: SiteDictionary = {
         placeholder: "10-digit Indian mobile number",
         hint: "Used strictly for your requested consultation callback.",
       },
-      cityOrDistrict: { label: "City or District", placeholder: "e.g., Chennai, Madurai, Coimbatore" },
+      cityOrDistrict: {
+        label: "City or District",
+        placeholder: "e.g., Chennai, Madurai, Coimbatore",
+      },
       existingLoanAmount: {
         label: "Approx. Existing Gold Loan Amount (₹)",
         placeholder: "e.g., 80000",
@@ -696,7 +694,7 @@ export const enDictionary: SiteDictionary = {
       },
       missionTitle: "Our Purpose & Financial Approach",
       missionParagraphs: [
-        "Across Tamil Nadu and India, households frequently pledge gold ornaments during temporary financial requirements. Over time, however, high interest rates, older valuation limits, or inflexible renewal terms can hold borrowers back.",
+        "Across India, households frequently pledge gold ornaments during temporary financial requirements. Over time, however, high interest rates, older valuation limits, or inflexible renewal terms can hold borrowers back.",
         "VK GOLD exists to bridge that gap responsibly. Rather than forcing families to sell sentimental ornaments permanently, we provide structured assistance to help settle existing pledges, facilitate transparent revaluation, and explore eligible re-pledging options.",
       ],
       whatWeDoTitle: "What VK GOLD Specializes In",
@@ -739,9 +737,9 @@ export const enDictionary: SiteDictionary = {
             "We minimize online personal data collection and never ask for Aadhaar, PAN, OTPs, or banking credentials through web forms.",
         },
         {
-          title: "Bilingual Accessibility",
+          title: "Clear Communication",
           description:
-            "Every concept, calculator output, and process step is communicated naturally in both English and Tamil.",
+            "Every concept, calculator output, and process step is communicated in plain, everyday English.",
         },
       ],
     },
@@ -920,7 +918,7 @@ export const enDictionary: SiteDictionary = {
       whoBenefitsList: [
         "Borrowers currently paying steep interest rates on older finance or pawn pledges.",
         "Individuals seeking consolidated clarity across multiple smaller gold pledges.",
-        "Customers wanting bilingual English or Tamil guidance through branch formalities.",
+        "Customers wanting clear, step-by-step guidance through branch formalities.",
       ],
       processTitle: "Step-by-Step Transfer Coordination",
       processSteps: [
@@ -962,7 +960,7 @@ export const enDictionary: SiteDictionary = {
       checklistItems: [
         "Name or type of institution holding your current gold pledge (bank, finance company, or pawn shop).",
         "Approximate outstanding principal and recent interest balance from your pledge receipt.",
-        "Your city or district and preferred consultation language (English or Tamil).",
+        "Your city or district and preferred consultation callback time.",
         "Whether your primary goal is lowering interest outlay, unlocking additional cash, or closing an overdue pledge.",
       ],
       privacyReminder:
@@ -1008,12 +1006,12 @@ export const enDictionary: SiteDictionary = {
     contactPage: {
       seoTitle: "Contact Us | Request a Consultation | VK GOLD",
       seoDescription:
-        "Connect with VK GOLD in English or Tamil to request a consultation about gold loan redemption, re-pledging, or transfer assistance.",
+        "Connect with VK GOLD to request a consultation about gold loan redemption, re-pledging, or transfer assistance.",
       hero: {
         eyebrow: "Contact VK GOLD",
         title: "Speak With Our Consultation Team",
         subtitle:
-          "Share your basic loan context below to request a callback in English or Tamil.",
+          "Share your basic loan context below to request a callback from our team.",
       },
       channelsTitle: "Verified Direct Channels",
       channelsUnavailableNotice:
@@ -1049,7 +1047,7 @@ export const enDictionary: SiteDictionary = {
         {
           title: "2. How Your Information Is Used",
           body: [
-            "Submitted consultation details are used solely to respond to your requested enquiry regarding gold loan redemption, re-pledging, or transfer assistance in your chosen language (English or Tamil).",
+            "Submitted consultation details are used solely to respond to your requested enquiry regarding gold loan redemption, re-pledging, or transfer assistance.",
             "Calculator inputs run locally in your browser and are not transmitted or stored unless you explicitly include context in an enquiry.",
           ],
         },

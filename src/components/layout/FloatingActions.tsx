@@ -12,7 +12,7 @@ export function FloatingActions({ locale }: { locale: Locale }) {
   const { isOpen, openModal } = useConsultationModal();
   const [showBackToTop, setShowBackToTop] = useState(false);
 
-  const whatsappUrl = getWhatsappUrl(locale);
+  const whatsappUrl = getWhatsappUrl();
   const phoneHref = getPhoneHref();
 
   useScrollFrame(() => setShowBackToTop(window.scrollY > 460));

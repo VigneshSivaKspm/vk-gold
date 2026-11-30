@@ -10,9 +10,6 @@ const KEYWORDS = [
   "gold loan interest reduction",
   "redeem pledged gold",
   "additional cash against pledged gold",
-  "தங்க நகை மறு அடகு",
-  "அடகு நகை மீட்பு",
-  "குறைந்த வட்டி நகை கடன்",
   "VK GOLD",
 ];
 
@@ -30,8 +27,8 @@ function meta(key: "name" | "property", name: string, content: string): HeadTag 
   return { tag: "meta", attrs: { [key]: name, content } };
 }
 
-function link(rel: string, href: string, hreflang?: string): HeadTag {
-  return { tag: "link", attrs: { rel, href, ...(hreflang ? { hreflang } : {}) } };
+function link(rel: string, href: string): HeadTag {
+  return { tag: "link", attrs: { rel, href } };
 }
 
 export function buildPageMetadata(options: {
@@ -42,9 +39,7 @@ export function buildPageMetadata(options: {
 }): PageMetadata {
   const { route, locale, title, description } = options;
   const dict = getDictionary(locale);
-  const enUrl = `${brandConfig.siteUrl}${getLocalizedPath(route, "en")}`;
-  const taUrl = `${brandConfig.siteUrl}${getLocalizedPath(route, "ta")}`;
-  const canonicalUrl = locale === "ta" ? taUrl : enUrl;
+  const canonicalUrl = `${brandConfig.siteUrl}${getLocalizedPath(route, locale)}`;
 
   return {
     title,
@@ -52,13 +47,9 @@ export function buildPageMetadata(options: {
       meta("name", "description", description),
       meta("name", "keywords", KEYWORDS.join(",")),
       link("canonical", canonicalUrl),
-      link("alternate", enUrl, "en"),
-      link("alternate", taUrl, "ta"),
-      link("alternate", enUrl, "x-default"),
       meta("property", "og:type", "website"),
       meta("property", "og:site_name", dict.brandName),
-      meta("property", "og:locale", locale === "ta" ? "ta_IN" : "en_IN"),
-      meta("property", "og:locale:alternate", locale === "ta" ? "en_IN" : "ta_IN"),
+      meta("property", "og:locale", "en_IN"),
       meta("property", "og:title", title),
       meta("property", "og:description", description),
       meta("property", "og:url", canonicalUrl),

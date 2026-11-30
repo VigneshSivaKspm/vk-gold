@@ -14,8 +14,7 @@
   --color-emerald-positive: #126e47;
   --color-shortfall-amber: #9a3412;
 
-  --font-sans: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
-  --font-tamil: "Noto Sans Tamil", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
 :root {
@@ -50,17 +49,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-}
-
-/* Generous readability line-height for Tamil script */
-html[lang="ta"] body {
-  line-height: 1.72;
-}
-
-html[lang="ta"] h1,
-html[lang="ta"] h2,
-html[lang="ta"] h3 {
-  line-height: 1.32;
 }
 
 /* Custom subtle luxury scrollbar */

@@ -1,4 +1,4 @@
-export type Locale = "en" | "ta";
+export type Locale = "en";
 
 export type RouteKey =
   | "home"
@@ -20,23 +20,18 @@ export interface TestimonialItem {
   location: string;
   serviceUsed: string;
   quoteEn: string;
-  quoteTa: string;
   verifiedSourceNote?: string;
 }
 
 export interface BrandContactConfig {
   siteUrl: string;
-  brandNameEn: string;
-  brandNameTa: string;
+  brandName: string;
   phone: string | null;
   whatsappNumber: string | null;
   email: string | null;
-  officeAddressEn: string | null;
-  officeAddressTa: string | null;
-  businessHoursEn: string | null;
-  businessHoursTa: string | null;
-  confirmedServiceLocationsEn: string[];
-  confirmedServiceLocationsTa: string[];
+  officeAddress: string | null;
+  businessHours: string | null;
+  confirmedServiceLocations: string[];
   social: {
     instagram: string | null;
     facebook: string | null;

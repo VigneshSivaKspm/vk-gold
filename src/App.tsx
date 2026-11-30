@@ -2,17 +2,14 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { NotFoundPage } from "@/components/pages/NotFoundPage";
-import { hasDictionary, loadDictionary } from "@/i18n";
-import { getMetadataForPath, requiredLocales } from "@/lib/page-metadata";
+import { getMetadataForPath } from "@/lib/page-metadata";
 import { applyPageMetadata } from "@/lib/seo";
 import { matchRoute, ROUTES } from "@/routes";
 
 export function App() {
   const { pathname } = useLocation();
-  const [, setLoadedCount] = useState(0);
-  const ready = requiredLocales(pathname).every(hasDictionary);
   const match = matchRoute(pathname);
-  const locale = match?.locale ?? "en";
+  const locale = "en" as const;
 
   // Skip the entrance fade on first load so prerendered content never flashes.
   const [initialPathname] = useState(pathname);
@@ -20,23 +17,10 @@ export function App() {
   if (!hasNavigated && pathname !== initialPathname) setHasNavigated(true);
 
   useEffect(() => {
-    if (ready) return;
-    let cancelled = false;
-    void Promise.all(requiredLocales(pathname).map(loadDictionary)).then(() => {
-      if (!cancelled) setLoadedCount((count) => count + 1);
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, [pathname, ready]);
-
-  useEffect(() => {
-    if (!ready) return;
     document.documentElement.lang = locale;
     applyPageMetadata(getMetadataForPath(pathname));
-  }, [pathname, locale, ready]);
+  }, [pathname, locale]);
 
-  if (!ready) return null;
   if (!match) return <NotFoundPage />;
 
   return (

@@ -34,7 +34,8 @@ describe("VK GOLD Interactive Components", () => {
 
   it("hides TestimonialsSection completely when verifiedTestimonials is empty", () => {
     const { container } = renderWithProviders(
-      <TestimonialsSection locale="en" items={[]} />);
+      <TestimonialsSection locale="en" items={[]} />,
+    );
     expect(container.firstChild).toBeNull();
   });
 
@@ -49,22 +50,22 @@ describe("VK GOLD Interactive Components", () => {
             location: "Chennai",
             serviceUsed: "Gold Loan Redemption",
             quoteEn: "Clear explanation of closure balance before proceeding.",
-            quoteTa: "தெளிவான விளக்கம் கிடைத்தது.",
           },
         ]}
-      />);
+      />,
+    );
 
     expect(screen.getByText(/Clear explanation of closure balance/i)).toBeInTheDocument();
   });
 
-  it("filters FAQ items cleanly in Tamil", () => {
-    renderWithProviders(<FaqSection locale="ta" searchable={true} />);
+  it("filters FAQ items cleanly via search", () => {
+    renderWithProviders(<FaqSection locale="en" searchable={true} />);
 
     const searchInput = screen.getByRole("searchbox");
-    fireEvent.change(searchInput, { target: { value: "வட்டி" } });
+    fireEvent.change(searchInput, { target: { value: "guaranteed" } });
 
     expect(
-      screen.getByText("குறைந்த வட்டி விகிதம் உறுதியாகக் கிடைக்குமா?"),
+      screen.getByText("Is a lower interest rate guaranteed?"),
     ).toBeInTheDocument();
   });
 });

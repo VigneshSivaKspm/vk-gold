@@ -23,15 +23,12 @@ export function OrganizationSchema({ locale }: { locale: Locale }) {
     brandConfig.social.youtube,
   ].filter(Boolean);
 
-  const areaServed =
-    locale === "ta"
-      ? brandConfig.confirmedServiceLocationsTa
-      : brandConfig.confirmedServiceLocationsEn;
+  const areaServed = brandConfig.confirmedServiceLocations;
 
   const data: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "FinancialService",
-    name: locale === "ta" ? `${brandConfig.brandNameEn} (${brandConfig.brandNameTa})` : brandConfig.brandNameEn,
+    name: brandConfig.brandName,
     url: brandConfig.siteUrl,
     description: dict.seo.organizationDescription,
     ...(brandConfig.phone ? { telephone: brandConfig.phone } : {}),
@@ -73,7 +70,6 @@ export function ServiceSchema({
   name,
   description,
   url,
-  locale,
 }: {
   name: string;
   description: string;
@@ -89,7 +85,7 @@ export function ServiceSchema({
     url,
     provider: {
       "@type": "Organization",
-      name: locale === "ta" ? brandConfig.brandNameTa : brandConfig.brandNameEn,
+      name: brandConfig.brandName,
       url: brandConfig.siteUrl,
     },
   };

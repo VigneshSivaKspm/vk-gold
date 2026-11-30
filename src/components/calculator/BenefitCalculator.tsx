@@ -147,10 +147,7 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
   const comparableSaved = output.annualInterestDifferenceOnComparable >= 0;
 
   const handleConsultWithEstimate = () => {
-    const summaryText =
-      locale === "ta"
-        ? `கணக்கீட்டாளர் மதிப்பீடு: பழைய தீர்வு ${formatINR(output.existingSettlementAmount)}, மதிப்பிடப்பட்ட புதிய கடன் ${formatINR(output.newEstimatedLoanAmount)}, கட்டணங்கள் ${formatINR(output.applicableCharges)}.`
-        : `Estimator context: Existing settlement ${formatINR(output.existingSettlementAmount)}, estimated new loan ${formatINR(output.newEstimatedLoanAmount)}, charges ${formatINR(output.applicableCharges)}.`;
+    const summaryText = `Estimator context: Existing settlement ${formatINR(output.existingSettlementAmount)}, estimated new loan ${formatINR(output.newEstimatedLoanAmount)}, charges ${formatINR(output.applicableCharges)}.`;
 
     openModal({
       preselectedService: "re_pledging",

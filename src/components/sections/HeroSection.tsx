@@ -42,23 +42,15 @@ export function HeroSection({ locale }: { locale: Locale }) {
               {t.supportingHeadline}
             </p>
 
-            {/* Dual-language cultural anchor strip */}
-            <div
-              style={{ "--stagger": 3 } as CSSProperties}
-              className="hero-in mt-4 inline-block rounded-xl border border-[#D5930F]/35 bg-[#F8F2E7]/85 px-4 py-2 text-sm font-medium text-[#4A2F04]"
-            >
-              {t.secondaryBrandLine}
-            </div>
-
             <p
-              style={{ "--stagger": 4 } as CSSProperties}
+              style={{ "--stagger": 3 } as CSSProperties}
               className="hero-in mt-5 max-w-xl text-base leading-relaxed text-[#5E5751] sm:text-lg"
             >
               {t.description}
             </p>
 
             <div
-              style={{ "--stagger": 5 } as CSSProperties}
+              style={{ "--stagger": 4 } as CSSProperties}
               className="hero-in mt-8 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-center"
             >
               <MagneticButton

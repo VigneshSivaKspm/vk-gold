@@ -58,7 +58,7 @@ export function ServiceDetailPageView({
               size="md"
               onClick={() => openModal({ preselectedService: enquiryService })}
             >
-              {getConsultationCtaLabel(locale)}
+              {getConsultationCtaLabel()}
             </MagneticButton>
             <MagneticButton
               variant="gold"

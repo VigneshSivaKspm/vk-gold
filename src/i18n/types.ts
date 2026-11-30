@@ -19,9 +19,6 @@ export interface NavTranslation {
   skipToContent: string;
   openMenu: string;
   closeMenu: string;
-  languageLabel: string;
-  switchToEn: string;
-  switchToTa: string;
   backToTop: string;
 }
 
@@ -33,7 +30,6 @@ export interface HomeTranslation {
     description: string;
     primaryCta: string;
     secondaryCta: string;
-    secondaryBrandLine: string;
     scrollPrompt: string;
     artwork: {
       pledgedTitle: string;
@@ -385,7 +381,7 @@ export interface PagesTranslation {
 }
 
 export interface SiteDictionary {
-  locale: "en" | "ta";
+  locale: "en";
   brandName: string;
   brandTagline: string;
   seo: {

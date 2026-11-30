@@ -10,23 +10,17 @@ import {
 import { getDictionary } from "@/i18n";
 import { getLocalizedPath } from "@/lib/routes";
 import { VkGoldLogo } from "@/components/ui/VkGoldLogo";
-import { LanguageSwitch } from "./LanguageSwitch";
 import type { Locale, RouteKey } from "@/types";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
   const phoneHref = getPhoneHref();
   const emailHref = getEmailHref();
-  const whatsappUrl = getWhatsappUrl(locale);
+  const whatsappUrl = getWhatsappUrl();
 
-  const officeAddress =
-    locale === "ta" ? brandConfig.officeAddressTa : brandConfig.officeAddressEn;
-  const businessHours =
-    locale === "ta" ? brandConfig.businessHoursTa : brandConfig.businessHoursEn;
-  const confirmedAreas =
-    locale === "ta"
-      ? brandConfig.confirmedServiceLocationsTa
-      : brandConfig.confirmedServiceLocationsEn;
+  const officeAddress = brandConfig.officeAddress;
+  const businessHours = brandConfig.businessHours;
+  const confirmedAreas = brandConfig.confirmedServiceLocations;
 
   const hasAnyContactConfigured = Boolean(
     phoneHref || emailHref || whatsappUrl || officeAddress || businessHours,
@@ -62,14 +56,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link to={getLocalizedPath("home", locale)} className="group inline-block">
-              <VkGoldLogo locale={locale} showTamilSub={true} size="lg" />
+              <VkGoldLogo locale={locale} size="lg" />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#5E5751]">
               {dict.footer.description}
             </p>
-            <div className="mt-5 flex flex-wrap items-center gap-3">
-              <LanguageSwitch locale={locale} />
-            </div>
             <p className="mt-4 text-xs font-medium text-[#8B5A03]">
               www.vkgold.com
             </p>

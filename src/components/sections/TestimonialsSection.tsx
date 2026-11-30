@@ -86,7 +86,7 @@ export function TestimonialsSection({
 
             <div key={currentItem.id} className="anim-fade-up mt-6">
               <blockquote className="text-xl leading-relaxed text-[#4A2F04] sm:text-2xl">
-                “{locale === "ta" ? currentItem.quoteTa : currentItem.quoteEn}”
+                “{currentItem.quoteEn}”
               </blockquote>
               <div className="mt-5 flex flex-wrap items-center gap-2 text-sm">
                 <span className="font-bold text-[#4A2F04]">

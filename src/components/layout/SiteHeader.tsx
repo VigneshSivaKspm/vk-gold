@@ -9,7 +9,6 @@ import { useConsultationModal } from "@/components/providers/AppProviders";
 import { Collapse } from "@/components/ui/Collapse";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 import { VkGoldLogo } from "@/components/ui/VkGoldLogo";
-import { LanguageSwitch } from "./LanguageSwitch";
 import type { Locale, RouteKey } from "@/types";
 
 interface SiteHeaderProps {
@@ -109,7 +108,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
     },
   ];
 
-  const ctaLabel = getConsultationCtaLabel(locale);
+  const ctaLabel = getConsultationCtaLabel();
 
   return (
     <header
@@ -125,7 +124,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
           to={getLocalizedPath("home", locale)}
           className="group shrink-0 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8B5A03]"
         >
-          <VkGoldLogo locale={locale} showTamilSub={true} compactSub={true} size="md" />
+          <VkGoldLogo locale={locale} compactSub={true} size="md" />
         </Link>
 
         {/* Desktop Navigation */}
@@ -243,7 +242,6 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
 
         {/* Right Controls */}
         <div className="hidden shrink-0 items-center gap-2 xl:flex 2xl:gap-2.5">
-          <LanguageSwitch locale={locale} compact />
           <MagneticButton
             variant="burgundy"
             size="sm"
@@ -257,7 +255,6 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
 
         {/* Mobile & Tablet Controls */}
         <div className="flex items-center gap-2 xl:hidden">
-          <LanguageSwitch locale={locale} compact />
           <button
             type="button"
             aria-label={mobileMenuOpen ? dict.nav.closeMenu : dict.nav.openMenu}

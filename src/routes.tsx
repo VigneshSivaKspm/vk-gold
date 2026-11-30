@@ -79,10 +79,8 @@ export const ROUTES: Record<RouteKey, RouteDefinition> = {
 export function matchRoute(pathname: string): { route: RouteKey; locale: Locale } | null {
   const normalized = pathname.replace(/\/+$/, "") || "/";
   for (const route of getAllRouteKeys()) {
-    for (const locale of ["en", "ta"] as const) {
-      if (getLocalizedPath(route, locale) === normalized) {
-        return { route, locale };
-      }
+    if (getLocalizedPath(route, "en") === normalized) {
+      return { route, locale: "en" };
     }
   }
   return null;

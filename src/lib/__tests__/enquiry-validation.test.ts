@@ -8,30 +8,30 @@ describe("Enquiry Validation & Normalization", () => {
     expect(normalizeIndianMobile("98765-43210")).toBe("9876543210");
   });
 
-  it("accepts valid Tamil and English enquiry submissions and strips HTML brackets", () => {
-    const schema = createEnquirySchema("ta");
+  it("accepts valid enquiry submissions, optional amount omission, and strips HTML brackets", () => {
+    const schema = createEnquirySchema();
     const parsed = schema.safeParse({
-      fullName: "செந்தில் <script> குமார்",
+      fullName: "Arun <script> Kumar",
       mobileNumber: "+91 98401 23456",
-      cityOrDistrict: "மதுரை",
+      cityOrDistrict: "Madurai",
       existingLoanAmount: "85000",
       existingLoanProvider: "bank",
       requiredService: "redemption",
       preferredContactTime: "morning",
-      message: "நகை மீட்பு விவரம் வேண்டும்",
+      message: "Need details on gold loan redemption",
       consentAccepted: true,
-      locale: "ta",
+      locale: "en",
       website: "",
     });
 
     expect(parsed.success).toBe(true);
     if (parsed.success) {
-      expect(parsed.data.fullName).toBe("செந்தில் script குமார்");
+      expect(parsed.data.fullName).toBe("Arun script Kumar");
       expect(parsed.data.mobileNumber).toBe("9840123456");
       expect(parsed.data.existingLoanAmount).toBe(85000);
     }
 
-    const omittedOptional = createEnquirySchema("en").safeParse({
+    const omittedOptional = schema.safeParse({
       fullName: "Priya Raman",
       mobileNumber: "9876543210",
       cityOrDistrict: "Salem",
@@ -47,9 +47,9 @@ describe("Enquiry Validation & Normalization", () => {
     }
   });
 
-  it("rejects invalid Indian mobile numbers and unaccepted consent with localized messages", () => {
-    const enSchema = createEnquirySchema("en");
-    const invalidEn = enSchema.safeParse({
+  it("rejects invalid Indian mobile numbers and unaccepted consent", () => {
+    const schema = createEnquirySchema();
+    const invalid = schema.safeParse({
       fullName: "Karthik",
       mobileNumber: "1234567890",
       cityOrDistrict: "Chennai",
@@ -60,24 +60,11 @@ describe("Enquiry Validation & Normalization", () => {
       locale: "en",
     });
 
-    expect(invalidEn.success).toBe(false);
-    if (!invalidEn.success) {
-      const messages = invalidEn.error.issues.map((i) => i.message);
+    expect(invalid.success).toBe(false);
+    if (!invalid.success) {
+      const messages = invalid.error.issues.map((i) => i.message);
       expect(messages.some((m) => m.includes("10-digit Indian mobile"))).toBe(true);
       expect(messages.some((m) => m.includes("confirm your consent"))).toBe(true);
     }
-
-    const taSchema = createEnquirySchema("ta");
-    const invalidTa = taSchema.safeParse({
-      fullName: "A",
-      mobileNumber: "0000000000",
-      cityOrDistrict: "",
-      existingLoanProvider: "bank",
-      requiredService: "redemption",
-      preferredContactTime: "morning",
-      consentAccepted: false,
-      locale: "ta",
-    });
-    expect(invalidTa.success).toBe(false);
   });
 });

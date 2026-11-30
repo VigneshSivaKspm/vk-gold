@@ -11,7 +11,7 @@ export function FinalCtaSection({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
   const t = dict.home.finalCta;
   const { openModal } = useConsultationModal();
-  const ctaLabel = getConsultationCtaLabel(locale);
+  const ctaLabel = getConsultationCtaLabel();
 
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-[#4A2F04] via-[#3D2703] to-[#2E1D02] py-16 text-[#FFFCF5] sm:py-20 lg:py-24">

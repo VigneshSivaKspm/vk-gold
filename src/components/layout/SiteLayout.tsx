@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { getDictionary } from "@/i18n";
 import { FloatingActions, ToastViewport } from "@/components/layout/FloatingActions";
-import { LocalePersistenceSync } from "@/components/layout/LanguageSwitch";
 import { ScrollManager } from "@/components/layout/ScrollManager";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -15,7 +14,6 @@ export function SiteLayout({ locale, children }: { locale: Locale; children: Rea
 
   return (
     <AppProviders>
-      <LocalePersistenceSync currentLocale={locale} />
       <TopScrollIndicator />
       <ToastViewport />
       <ConsultationModal locale={locale} />
