@@ -115,15 +115,15 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
     <header
       className={`sticky top-0 z-50 transition-[background-color,border-color,box-shadow] duration-300 ${
         scrolled
-          ? "border-b border-[#C49A45]/30 bg-[#FFFCF5]/[0.98] shadow-[0_10px_30px_-18px_rgba(66,15,29,0.22)]"
-          : "border-b border-[#C49A45]/15 bg-[#FFFCF5]/95"
+          ? "border-b border-[#D5930F]/30 bg-[#FFFCF5]/[0.98] shadow-[0_10px_30px_-18px_rgba(74,47,4,0.22)]"
+          : "border-b border-[#D5930F]/15 bg-[#FFFCF5]/95"
       }`}
     >
       <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-2 px-4 py-3 sm:px-6 lg:px-8">
         {/* Brand Mark */}
         <Link
           to={getLocalizedPath("home", locale)}
-          className="group shrink-0 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#855E13]"
+          className="group shrink-0 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8B5A03]"
         >
           <VkGoldLogo locale={locale} showTamilSub={true} compactSub={true} size="md" />
         </Link>
@@ -141,14 +141,14 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                 to={getLocalizedPath(item.route, locale)}
                 className={`relative whitespace-nowrap rounded-full px-2.5 py-2 text-[13px] font-semibold transition-colors 2xl:px-3.5 2xl:text-sm ${
                   active
-                    ? "text-[#420F1D]"
-                    : "text-[#5E5751] hover:bg-[#F8F2E7] hover:text-[#420F1D]"
+                    ? "text-[#4A2F04]"
+                    : "text-[#5E5751] hover:bg-[#F8F2E7] hover:text-[#4A2F04]"
                 }`}
               >
                 {item.label}
                 {active && (
                   <span
-                    className="anim-fade absolute inset-x-2.5 bottom-0.5 h-[2px] rounded-full bg-gradient-to-r from-[#420F1D] via-[#C49A45] to-[#420F1D]"
+                    className="anim-fade absolute inset-x-2.5 bottom-0.5 h-[2px] rounded-full bg-gradient-to-r from-[#7F5305] via-[#D5930F] to-[#7F5305]"
                   />
                 )}
               </Link>
@@ -169,20 +169,20 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
               onClick={() => setServicesOpen((prev) => !prev)}
               className={`relative inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-2 text-[13px] font-semibold transition-colors 2xl:px-3.5 2xl:text-sm ${
                 isRouteActive("services")
-                  ? "text-[#420F1D]"
-                  : "text-[#5E5751] hover:bg-[#F8F2E7] hover:text-[#420F1D]"
+                  ? "text-[#4A2F04]"
+                  : "text-[#5E5751] hover:bg-[#F8F2E7] hover:text-[#4A2F04]"
               }`}
             >
               <span>{dict.nav.services}</span>
               <ChevronDown
                 className={`h-3.5 w-3.5 transition-transform duration-200 ${
-                  servicesOpen ? "rotate-180 text-[#855E13]" : ""
+                  servicesOpen ? "rotate-180 text-[#8B5A03]" : ""
                 }`}
                 aria-hidden="true"
               />
               {isRouteActive("services") && (
                 <span
-                  className="anim-fade absolute inset-x-2.5 bottom-0.5 h-[2px] rounded-full bg-gradient-to-r from-[#420F1D] via-[#C49A45] to-[#420F1D]"
+                  className="anim-fade absolute inset-x-2.5 bottom-0.5 h-[2px] rounded-full bg-gradient-to-r from-[#7F5305] via-[#D5930F] to-[#7F5305]"
                 />
               )}
             </button>
@@ -191,7 +191,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                 <div className="absolute left-0 top-full z-50 pt-2">
                 <div
                   role="menu"
-                  className="anim-fade-up w-80 rounded-2xl border border-[#C49A45]/35 bg-[#FFFCF5] p-2.5 shadow-[0_24px_48px_-16px_rgba(66,15,29,0.22)]"
+                  className="anim-fade-up w-80 rounded-2xl border border-[#D5930F]/35 bg-[#FFFCF5] p-2.5 shadow-[0_24px_48px_-16px_rgba(74,47,4,0.22)]"
                 >
                   {servicesSubItems.map((sub) => (
                     <Link
@@ -201,11 +201,11 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                       onClick={() => setServicesOpen(false)}
                       className={`block rounded-xl p-3 transition-colors ${
                         pathname === getLocalizedPath(sub.route, locale)
-                          ? "bg-[#F8F2E7] text-[#420F1D]"
+                          ? "bg-[#F8F2E7] text-[#4A2F04]"
                           : "hover:bg-[#F8F2E7]/80"
                       }`}
                     >
-                      <div className="text-sm font-semibold text-[#420F1D]">
+                      <div className="text-sm font-semibold text-[#4A2F04]">
                         {sub.title}
                       </div>
                       <p className="mt-1 text-xs leading-relaxed text-[#5E5751]">
@@ -226,14 +226,14 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                 to={getLocalizedPath(item.route, locale)}
                 className={`relative whitespace-nowrap rounded-full px-2.5 py-2 text-[13px] font-semibold transition-colors 2xl:px-3.5 2xl:text-sm ${
                   active
-                    ? "text-[#420F1D]"
-                    : "text-[#5E5751] hover:bg-[#F8F2E7] hover:text-[#420F1D]"
+                    ? "text-[#4A2F04]"
+                    : "text-[#5E5751] hover:bg-[#F8F2E7] hover:text-[#4A2F04]"
                 }`}
               >
                 {item.label}
                 {active && (
                   <span
-                    className="anim-fade absolute inset-x-2.5 bottom-0.5 h-[2px] rounded-full bg-gradient-to-r from-[#420F1D] via-[#C49A45] to-[#420F1D]"
+                    className="anim-fade absolute inset-x-2.5 bottom-0.5 h-[2px] rounded-full bg-gradient-to-r from-[#7F5305] via-[#D5930F] to-[#7F5305]"
                   />
                 )}
               </Link>
@@ -263,7 +263,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
             aria-label={mobileMenuOpen ? dict.nav.closeMenu : dict.nav.openMenu}
             aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#C49A45]/45 bg-[#F8F2E7] text-[#420F1D] transition-colors hover:bg-[#E7D1A2]/40"
+            className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#D5930F]/45 bg-[#F8F2E7] text-[#4A2F04] transition-colors hover:bg-[#F9E29A]/40"
           >
             <span key={mobileMenuOpen ? "close" : "menu"} className="anim-fade">
               {mobileMenuOpen ? (
@@ -278,7 +278,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
 
       {/* Mobile Navigation Drawer */}
       <Collapse open={mobileMenuOpen} className="bg-[#FFFCF5] xl:hidden">
-            <div className="max-h-[82vh] overflow-y-auto border-t border-[#C49A45]/25 px-4 py-5 sm:px-6">
+            <div className="max-h-[82vh] overflow-y-auto border-t border-[#D5930F]/25 px-4 py-5 sm:px-6">
               <div className="flex flex-col gap-1.5">
                 {navItems.slice(0, 2).map((item) => (
                   <Link
@@ -287,7 +287,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                     onClick={() => setMobileMenuOpen(false)}
                     className={`rounded-xl px-4 py-3 text-base font-semibold transition-colors ${
                       isRouteActive(item.route)
-                        ? "bg-[#F8F2E7] text-[#420F1D]"
+                        ? "bg-[#F8F2E7] text-[#4A2F04]"
                         : "text-[#201C1A] hover:bg-[#F8F2E7]/65"
                     }`}
                   >
@@ -295,8 +295,8 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                   </Link>
                 ))}
 
-                <div className="my-1 rounded-2xl border border-[#C49A45]/30 bg-[#F8F2E7]/65 p-3">
-                  <div className="px-2 pb-2 text-xs font-semibold uppercase tracking-wider text-[#855E13]">
+                <div className="my-1 rounded-2xl border border-[#D5930F]/30 bg-[#F8F2E7]/65 p-3">
+                  <div className="px-2 pb-2 text-xs font-semibold uppercase tracking-wider text-[#8B5A03]">
                     {dict.nav.services}
                   </div>
                   <div className="flex flex-col gap-1">
@@ -305,7 +305,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                         key={sub.route}
                         to={getLocalizedPath(sub.route, locale)}
                         onClick={() => setMobileMenuOpen(false)}
-                        className="rounded-lg px-2.5 py-2 text-sm font-medium text-[#420F1D] transition-colors hover:bg-[#FFFCF5]"
+                        className="rounded-lg px-2.5 py-2 text-sm font-medium text-[#4A2F04] transition-colors hover:bg-[#FFFCF5]"
                       >
                         {sub.title}
                       </Link>
@@ -320,7 +320,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                     onClick={() => setMobileMenuOpen(false)}
                     className={`rounded-xl px-4 py-3 text-base font-semibold transition-colors ${
                       isRouteActive(item.route)
-                        ? "bg-[#F8F2E7] text-[#420F1D]"
+                        ? "bg-[#F8F2E7] text-[#4A2F04]"
                         : "text-[#201C1A] hover:bg-[#F8F2E7]/65"
                     }`}
                   >
@@ -329,7 +329,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
                 ))}
               </div>
 
-              <div className="mt-5 flex flex-col gap-3 border-t border-[#C49A45]/25 pt-4">
+              <div className="mt-5 flex flex-col gap-3 border-t border-[#D5930F]/25 pt-4">
                 <MagneticButton
                   variant="burgundy"
                   size="lg"

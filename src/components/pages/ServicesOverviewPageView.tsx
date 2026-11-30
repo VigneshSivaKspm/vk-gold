@@ -25,7 +25,7 @@ export function ServicesOverviewPageView({ locale }: { locale: Locale }) {
       <section className="bg-[#FFFCF5] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h2 className="font-serif text-3xl font-semibold text-[#420F1D]">
+            <h2 className="text-3xl font-semibold text-[#4A2F04]">
               {t.comparisonTitle}
             </h2>
             <p className="mt-3 text-base text-[#5E5751]">{t.comparisonSubtitle}</p>
@@ -35,13 +35,13 @@ export function ServicesOverviewPageView({ locale }: { locale: Locale }) {
             {t.detailedServices.map((service, idx) => (
               <div
                 key={service.id}
-                className="flex flex-col justify-between rounded-3xl border border-[#C49A45]/40 bg-gradient-to-br from-[#FFFCF5] to-[#F8F2E7]/85 p-6 shadow-sm sm:p-8"
+                className="flex flex-col justify-between rounded-3xl border border-[#D5930F]/40 bg-gradient-to-br from-[#FFFCF5] to-[#F8F2E7]/85 p-6 shadow-sm sm:p-8"
               >
                 <div>
-                  <span className="inline-flex rounded-full border border-[#C49A45]/45 bg-[#FFFCF5] px-3 py-1 text-xs font-bold text-[#855E13]">
+                  <span className="inline-flex rounded-full border border-[#D5930F]/45 bg-[#FFFCF5] px-3 py-1 text-xs font-bold text-[#8B5A03]">
                     0{idx + 1}
                   </span>
-                  <h3 className="mt-4 font-serif text-2xl font-semibold text-[#420F1D]">
+                  <h3 className="mt-4 text-2xl font-semibold text-[#4A2F04]">
                     {service.title}
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-[#5E5751]">
@@ -64,7 +64,7 @@ export function ServicesOverviewPageView({ locale }: { locale: Locale }) {
                   </ul>
                 </div>
 
-                <div className="mt-7 border-t border-[#C49A45]/25 pt-5">
+                <div className="mt-7 border-t border-[#D5930F]/25 pt-5">
                   <MagneticButton
                     variant="burgundy"
                     size="md"

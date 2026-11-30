@@ -105,9 +105,9 @@ export function HowItWorksSection({
         <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
           {/* Left Sticky Interactive Visual Storytelling Stage */}
           <div className="lg:sticky lg:top-28 lg:col-span-5">
-            <div className="relative overflow-hidden rounded-3xl border border-[#C49A45]/45 bg-gradient-to-br from-[#F8F2E7] via-[#FFFCF5] to-[#F3E7CC]/60 p-6 shadow-[0_24px_54px_-24px_rgba(66,15,29,0.2)] sm:p-8">
+            <div className="relative overflow-hidden rounded-3xl border border-[#D5930F]/45 bg-gradient-to-br from-[#F8F2E7] via-[#FFFCF5] to-[#F3E7CC]/60 p-6 shadow-[0_24px_54px_-24px_rgba(74,47,4,0.2)] sm:p-8">
               <div className="flex items-center justify-between">
-                <span className="rounded-full border border-[#C49A45]/45 bg-[#FFFCF5] px-3.5 py-1 text-xs font-bold text-[#420F1D]">
+                <span className="rounded-full border border-[#D5930F]/45 bg-[#FFFCF5] px-3.5 py-1 text-xs font-bold text-[#4A2F04]">
                   {currentStepData?.stepNumber} / 0{t.steps.length}
                 </span>
                 <div className="flex gap-1.5">
@@ -119,8 +119,8 @@ export function HowItWorksSection({
                       aria-label={s.title}
                       className={`h-2 cursor-pointer rounded-full transition-[width,background-color] ${
                         idx === activeStep
-                          ? "w-6 bg-[#420F1D]"
-                          : "w-2 bg-[#C49A45]/45 hover:bg-[#C49A45]"
+                          ? "w-6 bg-[#7F5305]"
+                          : "w-2 bg-[#D5930F]/45 hover:bg-[#D5930F]"
                       }`}
                     />
                   ))}
@@ -139,7 +139,7 @@ export function HowItWorksSection({
                     cx="90"
                     cy="90"
                     r="82"
-                    stroke="#E7D1A2"
+                    stroke="#F9E29A"
                     strokeWidth="2"
                     strokeDasharray="6 6"
                   />
@@ -148,7 +148,7 @@ export function HowItWorksSection({
                     cx="90"
                     cy="90"
                     r="70"
-                    stroke="#420F1D"
+                    stroke="#7F5305"
                     strokeWidth="3"
                     strokeLinecap="round"
                     strokeDasharray="440"
@@ -159,7 +159,7 @@ export function HowItWorksSection({
 
                 <div
                   key={activeStep}
-                  className="anim-pop flex h-20 w-20 items-center justify-center rounded-2xl border border-[#C49A45]/50 bg-[#420F1D] text-[#E7D1A2] shadow-lg"
+                  className="anim-pop flex h-20 w-20 items-center justify-center rounded-2xl border border-[#D5930F]/50 bg-[#7F5305] text-[#F9E29A] shadow-lg"
                 >
                     <ActiveIcon className="h-9 w-9" aria-hidden="true" />
                 </div>
@@ -167,7 +167,7 @@ export function HowItWorksSection({
 
               {currentStepData && (
                   <div key={currentStepData.stepNumber} className="anim-fade-up text-center">
-                    <h3 className="font-serif text-2xl font-semibold text-[#420F1D]">
+                    <h3 className="text-2xl font-semibold text-[#4A2F04]">
                       {currentStepData.title}
                     </h3>
                     <p className="mt-2.5 text-sm leading-relaxed text-[#5E5751]">
@@ -187,11 +187,11 @@ export function HowItWorksSection({
             {/* Background & Scroll-Animated Spine */}
             <div
               aria-hidden="true"
-              className="absolute bottom-6 left-3 top-4 w-[2px] bg-[#E7D1A2]"
+              className="absolute bottom-6 left-3 top-4 w-[2px] bg-[#F9E29A]"
             >
               <div
                 ref={spineProgressRef}
-                className="h-full w-full origin-top bg-gradient-to-b from-[#420F1D] via-[#C49A45] to-[#126E47]"
+                className="h-full w-full origin-top bg-gradient-to-b from-[#7F5305] via-[#D5930F] to-[#126E47]"
               />
             </div>
 
@@ -209,8 +209,8 @@ export function HowItWorksSection({
                     onClick={() => setActiveStep(idx)}
                     className={`relative cursor-pointer rounded-2xl border p-5 transition-colors duration-200 sm:p-6 ${
                       isActive
-                        ? "border-[#420F1D] bg-[#F8F2E7] shadow-[0_14px_34px_-18px_rgba(66,15,29,0.24)]"
-                        : "border-[#C49A45]/30 bg-[#FFFCF5] hover:border-[#C49A45]/75 hover:bg-[#F8F2E7]/45"
+                        ? "border-[#7F5305] bg-[#F8F2E7] shadow-[0_14px_34px_-18px_rgba(74,47,4,0.24)]"
+                        : "border-[#D5930F]/30 bg-[#FFFCF5] hover:border-[#D5930F]/75 hover:bg-[#F8F2E7]/45"
                     }`}
                   >
                     {/* Node dot on spine */}
@@ -218,28 +218,28 @@ export function HowItWorksSection({
                       aria-hidden="true"
                       className={`absolute -left-[25px] top-7 flex h-5 w-5 items-center justify-center rounded-full border-2 transition-colors sm:-left-[33px] ${
                         isActive
-                          ? "border-[#420F1D] bg-[#420F1D]"
-                          : "border-[#C49A45] bg-[#FFFCF5]"
+                          ? "border-[#7F5305] bg-[#7F5305]"
+                          : "border-[#D5930F] bg-[#FFFCF5]"
                       }`}
                     >
                       <span
                         className={`h-1.5 w-1.5 rounded-full ${
-                          isActive ? "bg-[#E7D1A2]" : "bg-[#C49A45]"
+                          isActive ? "bg-[#F9E29A]" : "bg-[#D5930F]"
                         }`}
                       />
                     </span>
 
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#855E13]">
+                      <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#8B5A03]">
                         <Icon className="h-4 w-4" aria-hidden="true" />
                         {step.stepNumber}
                       </span>
-                      <span className="rounded-full bg-[#FFFCF5] px-2.5 py-0.5 text-[11px] font-medium text-[#420F1D] ring-1 ring-[#C49A45]/35">
+                      <span className="rounded-full bg-[#FFFCF5] px-2.5 py-0.5 text-[11px] font-medium text-[#4A2F04] ring-1 ring-[#D5930F]/35">
                         {step.highlight}
                       </span>
                     </div>
 
-                    <h3 className="mt-2.5 font-serif text-xl font-semibold text-[#420F1D]">
+                    <h3 className="mt-2.5 text-xl font-semibold text-[#4A2F04]">
                       {step.title}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-[#5E5751]">

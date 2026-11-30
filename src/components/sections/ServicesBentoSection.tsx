@@ -72,8 +72,8 @@ export function ServicesBentoSection({ locale }: { locale: Locale }) {
                 <TiltCard
                   className={`h-full rounded-3xl border p-6 sm:p-7 ${
                     isHeroTile
-                      ? "border-[#C49A45]/55 bg-gradient-to-br from-[#F8F2E7] via-[#FFFCF5] to-[#F3E7CC]/55 shadow-[0_20px_50px_-24px_rgba(66,15,29,0.22)]"
-                      : "border-[#C49A45]/35 bg-[#FFFCF5]/95 shadow-sm hover:border-[#C49A45]"
+                      ? "border-[#D5930F]/55 bg-gradient-to-br from-[#F8F2E7] via-[#FFFCF5] to-[#F3E7CC]/55 shadow-[0_20px_50px_-24px_rgba(74,47,4,0.22)]"
+                      : "border-[#D5930F]/35 bg-[#FFFCF5]/95 shadow-sm hover:border-[#D5930F]"
                   }`}
                 >
                   <div
@@ -83,15 +83,15 @@ export function ServicesBentoSection({ locale }: { locale: Locale }) {
                   >
                     <div className={isWideFooterTile ? "max-w-2xl" : ""}>
                       <div className="flex items-center justify-between gap-3">
-                        <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#C49A45]/45 bg-[#420F1D] text-[#E7D1A2] shadow-sm">
+                        <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#D5930F]/45 bg-[#7F5305] text-[#F9E29A] shadow-sm">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </div>
-                        <span className="rounded-full border border-[#C49A45]/40 bg-[#F8F2E7] px-3 py-1 text-[11px] font-semibold text-[#855E13]">
+                        <span className="rounded-full border border-[#D5930F]/40 bg-[#F8F2E7] px-3 py-1 text-[11px] font-semibold text-[#8B5A03]">
                           {card.metricLabel}: {card.metricValue}
                         </span>
                       </div>
 
-                      <h3 className="mt-5 font-serif text-2xl font-semibold text-[#420F1D]">
+                      <h3 className="mt-5 text-2xl font-semibold text-[#4A2F04]">
                         {card.title}
                       </h3>
                       <p className="mt-2.5 text-sm leading-relaxed text-[#5E5751]">
@@ -100,10 +100,10 @@ export function ServicesBentoSection({ locale }: { locale: Locale }) {
                     </div>
 
                     {/* Bespoke inline visual hint per tile */}
-                    <div className="flex items-center justify-between gap-4 border-t border-[#C49A45]/25 pt-4 lg:border-t-0 lg:pt-0">
+                    <div className="flex items-center justify-between gap-4 border-t border-[#D5930F]/25 pt-4 lg:border-t-0 lg:pt-0">
                       <Link
                         to={getLocalizedPath(card.routeKey, locale)}
-                        className="group/link inline-flex items-center gap-2 text-sm font-semibold text-[#420F1D] transition-colors hover:text-[#855E13]"
+                        className="group/link inline-flex items-center gap-2 text-sm font-semibold text-[#4A2F04] transition-colors hover:text-[#8B5A03]"
                       >
                         <span>{t.learnMore}</span>
                         <ArrowUpRight

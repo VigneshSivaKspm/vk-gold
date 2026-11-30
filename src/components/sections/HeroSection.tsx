@@ -23,21 +23,21 @@ export function HeroSection({ locale }: { locale: Locale }) {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Editorial Column */}
           <div className="lg:col-span-6">
-            <div style={{ "--stagger": 0 } as CSSProperties} className="hero-in inline-flex items-center gap-2 rounded-full border border-[#C49A45]/50 bg-[#F8F2E7] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#420F1D]">
-              <Sparkles className="h-3.5 w-3.5 text-[#855E13]" aria-hidden="true" />
+            <div style={{ "--stagger": 0 } as CSSProperties} className="hero-in inline-flex items-center gap-2 rounded-full border border-[#D5930F]/50 bg-[#F8F2E7] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#4A2F04]">
+              <Sparkles className="h-3.5 w-3.5 text-[#8B5A03]" aria-hidden="true" />
               <span>{t.eyebrow}</span>
             </div>
 
             <h1
               style={{ "--stagger": 1 } as CSSProperties}
-              className="hero-in mt-5 font-serif text-4xl font-semibold tracking-tight text-[#420F1D] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.1]"
+              className="hero-in mt-5 text-4xl font-semibold tracking-tight text-[#4A2F04] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.1]"
             >
               {t.headline}
             </h1>
 
             <p
               style={{ "--stagger": 2 } as CSSProperties}
-              className="hero-in mt-4 text-lg font-semibold tracking-wide text-[#855E13] sm:text-xl"
+              className="hero-in mt-4 text-lg font-semibold tracking-wide text-[#8B5A03] sm:text-xl"
             >
               {t.supportingHeadline}
             </p>
@@ -45,7 +45,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
             {/* Dual-language cultural anchor strip */}
             <div
               style={{ "--stagger": 3 } as CSSProperties}
-              className="hero-in mt-4 inline-block rounded-xl border border-[#C49A45]/35 bg-[#F8F2E7]/85 px-4 py-2 text-sm font-medium text-[#420F1D]"
+              className="hero-in mt-4 inline-block rounded-xl border border-[#D5930F]/35 bg-[#F8F2E7]/85 px-4 py-2 text-sm font-medium text-[#4A2F04]"
             >
               {t.secondaryBrandLine}
             </div>
@@ -80,15 +80,15 @@ export function HeroSection({ locale }: { locale: Locale }) {
             </div>
 
             {/* Five-stage journey pill ribbon */}
-            <div style={{ "--stagger": 6 } as CSSProperties} className="hero-in mt-9 border-t border-[#C49A45]/30 pt-5">
+            <div style={{ "--stagger": 6 } as CSSProperties} className="hero-in mt-9 border-t border-[#D5930F]/30 pt-5">
               <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-[#5E5751]">
                 {t.artwork.journeySteps.map((step, index) => (
                   <span key={step} className="inline-flex items-center gap-1.5">
-                    <span className="rounded-full border border-[#C49A45]/40 bg-[#F8F2E7] px-2.5 py-1 text-[#420F1D]">
+                    <span className="rounded-full border border-[#D5930F]/40 bg-[#F8F2E7] px-2.5 py-1 text-[#4A2F04]">
                       {step}
                     </span>
                     {index < t.artwork.journeySteps.length - 1 && (
-                      <span aria-hidden="true" className="text-[#855E13]">
+                      <span aria-hidden="true" className="text-[#8B5A03]">
                         →
                       </span>
                     )}
@@ -102,7 +102,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
           <div className="lg:col-span-6">
             <div
               style={{ "--stagger": 7 } as CSSProperties}
-              className="hero-in relative mx-auto max-w-xl rounded-[2rem] border border-[#C49A45]/40 bg-gradient-to-br from-[#FFFCF5] via-[#FBF6EC] to-[#F8F2E7] p-6 shadow-[0_28px_70px_-24px_rgba(66,15,29,0.2)] sm:p-8"
+              className="hero-in relative mx-auto max-w-xl rounded-[2rem] border border-[#D5930F]/40 bg-gradient-to-br from-[#FFFCF5] via-[#FBF6EC] to-[#F8F2E7] p-6 shadow-[0_28px_70px_-24px_rgba(74,47,4,0.2)] sm:p-8"
             >
               {/* Rotating circular geometric accents */}
               <svg
@@ -111,21 +111,21 @@ export function HeroSection({ locale }: { locale: Locale }) {
                 fill="none"
                 aria-hidden="true"
               >
-                <circle cx="180" cy="180" r="150" stroke="#C49A45" strokeWidth="1" strokeDasharray="5 8" />
-                <circle cx="180" cy="180" r="105" stroke="#420F1D" strokeWidth="0.7" />
+                <circle cx="180" cy="180" r="150" stroke="#D5930F" strokeWidth="1" strokeDasharray="5 8" />
+                <circle cx="180" cy="180" r="105" stroke="#7F5305" strokeWidth="0.7" />
               </svg>
 
               {/* Card 1: Existing Pledged Gold */}
               <div
-                className="hero-float relative z-10 rounded-2xl border border-[#C49A45]/45 bg-[#FFFCF5] p-5 shadow-sm"
+                className="hero-float relative z-10 rounded-2xl border border-[#D5930F]/45 bg-[#FFFCF5] p-5 shadow-sm"
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex items-center gap-3.5">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#C49A45]/50 bg-[#F8F2E7] text-[#420F1D]">
-                      <Lock className="h-5 w-5 text-[#855E13]" aria-hidden="true" />
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#D5930F]/50 bg-[#F8F2E7] text-[#4A2F04]">
+                      <Lock className="h-5 w-5 text-[#8B5A03]" aria-hidden="true" />
                     </div>
                     <div>
-                      <div className="text-sm font-bold text-[#420F1D]">
+                      <div className="text-sm font-bold text-[#4A2F04]">
                         {t.artwork.pledgedTitle}
                       </div>
                       <div className="mt-0.5 text-xs text-[#5E5751]">
@@ -133,7 +133,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
                       </div>
                     </div>
                   </div>
-                  <span className="rounded-full border border-[#C49A45]/40 bg-[#F8F2E7] px-2.5 py-1 text-[11px] font-semibold text-[#855E13]">
+                  <span className="rounded-full border border-[#D5930F]/40 bg-[#F8F2E7] px-2.5 py-1 text-[11px] font-semibold text-[#8B5A03]">
                     01
                   </span>
                 </div>
@@ -149,7 +149,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
                 >
                   <path
                     d="M40 8 C 90 56, 230 12, 280 58"
-                    stroke="#E7D1A2"
+                    stroke="#F9E29A"
                     strokeWidth="2.5"
                     strokeDasharray="5 5"
                   />
@@ -157,14 +157,14 @@ export function HeroSection({ locale }: { locale: Locale }) {
                     className="hero-draw"
                     pathLength={1}
                     d="M40 8 C 90 56, 230 12, 280 58"
-                    stroke="#855E13"
+                    stroke="#8B5A03"
                     strokeWidth="2.5"
                     strokeLinecap="round"
                   />
-                  <circle cx="40" cy="8" r="5" fill="#420F1D" />
+                  <circle cx="40" cy="8" r="5" fill="#7F5305" />
                   <circle cx="280" cy="58" r="5" fill="#126E47" />
                 </svg>
-                <span className="absolute rounded-full border border-[#C49A45]/50 bg-[#FFFCF5] px-3.5 py-1 text-xs font-semibold text-[#420F1D] shadow-sm">
+                <span className="absolute rounded-full border border-[#D5930F]/50 bg-[#FFFCF5] px-3.5 py-1 text-xs font-semibold text-[#4A2F04] shadow-sm">
                   {t.artwork.flowLabel}
                 </span>
               </div>
@@ -179,7 +179,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
                       <TrendingUp className="h-5 w-5" aria-hidden="true" />
                     </div>
                     <div>
-                      <div className="text-sm font-bold text-[#420F1D]">
+                      <div className="text-sm font-bold text-[#4A2F04]">
                         {t.artwork.revaluationTitle}
                       </div>
                       <div className="mt-1 inline-flex items-center gap-1 rounded-full bg-[#126E47]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#126E47]">
@@ -188,16 +188,16 @@ export function HeroSection({ locale }: { locale: Locale }) {
                       </div>
                     </div>
                   </div>
-                  <span className="rounded-full bg-[#420F1D] px-2.5 py-1 text-[11px] font-semibold text-[#E7D1A2]">
+                  <span className="rounded-full bg-[#7F5305] px-2.5 py-1 text-[11px] font-semibold text-[#F9E29A]">
                     05
                   </span>
                 </div>
 
                 {/* Security Shield Sub-strip */}
-                <div className="mt-4 flex items-center gap-3 rounded-xl border border-[#C49A45]/30 bg-[#F8F2E7] px-3.5 py-2.5">
-                  <ShieldCheck className="h-5 w-5 shrink-0 text-[#420F1D]" aria-hidden="true" />
+                <div className="mt-4 flex items-center gap-3 rounded-xl border border-[#D5930F]/30 bg-[#F8F2E7] px-3.5 py-2.5">
+                  <ShieldCheck className="h-5 w-5 shrink-0 text-[#4A2F04]" aria-hidden="true" />
                   <div className="text-xs">
-                    <span className="font-semibold text-[#420F1D]">
+                    <span className="font-semibold text-[#4A2F04]">
                       {t.artwork.shieldLabel}:{" "}
                     </span>
                     <span className="text-[#5E5751]">{t.artwork.shieldNote}</span>
@@ -212,11 +212,11 @@ export function HeroSection({ locale }: { locale: Locale }) {
         <div className="mt-12 flex justify-center">
           <Link
             to={`${getLocalizedPath("home", locale)}#trust-strip`}
-            className="group inline-flex items-center gap-2 rounded-full border border-[#C49A45]/40 bg-[#F8F2E7]/85 px-4 py-2 text-xs font-medium text-[#420F1D] transition-colors hover:bg-[#F8F2E7]"
+            className="group inline-flex items-center gap-2 rounded-full border border-[#D5930F]/40 bg-[#F8F2E7]/85 px-4 py-2 text-xs font-medium text-[#4A2F04] transition-colors hover:bg-[#F8F2E7]"
           >
             <span>{t.scrollPrompt}</span>
             <span className="hero-bob">
-              <ArrowDown className="h-3.5 w-3.5 text-[#855E13]" aria-hidden="true" />
+              <ArrowDown className="h-3.5 w-3.5 text-[#8B5A03]" aria-hidden="true" />
             </span>
           </Link>
         </div>

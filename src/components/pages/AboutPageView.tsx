@@ -35,7 +35,7 @@ export function AboutPageView({ locale }: { locale: Locale }) {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <h2 className="font-serif text-3xl font-semibold text-[#420F1D]">
+              <h2 className="text-3xl font-semibold text-[#4A2F04]">
                 {t.missionTitle}
               </h2>
               <div className="mt-5 space-y-4 text-base leading-relaxed text-[#5E5751]">
@@ -47,9 +47,9 @@ export function AboutPageView({ locale }: { locale: Locale }) {
 
             {/* What We Are NOT Clarity Card */}
             <div className="lg:col-span-6">
-              <div className="rounded-3xl border border-[#420F1D]/25 bg-[#F8F2E7] p-6 shadow-sm sm:p-8">
-                <div className="flex items-center gap-2.5 text-sm font-bold text-[#420F1D]">
-                  <ShieldAlert className="h-5 w-5 text-[#855E13]" aria-hidden="true" />
+              <div className="rounded-3xl border border-[#7F5305]/25 bg-[#F8F2E7] p-6 shadow-sm sm:p-8">
+                <div className="flex items-center gap-2.5 text-sm font-bold text-[#4A2F04]">
+                  <ShieldAlert className="h-5 w-5 text-[#8B5A03]" aria-hidden="true" />
                   <span>{t.whatWeAreNotTitle}</span>
                 </div>
                 <p className="mt-2.5 text-sm text-[#5E5751]">{t.whatWeAreNotBody}</p>
@@ -57,10 +57,10 @@ export function AboutPageView({ locale }: { locale: Locale }) {
                   {t.whatWeAreNotPoints.map((point, idx) => (
                     <li
                       key={idx}
-                      className="flex items-start gap-2.5 rounded-xl border border-[#C49A45]/30 bg-[#FFFCF5] p-3 text-xs leading-relaxed text-[#201C1A] sm:text-sm"
+                      className="flex items-start gap-2.5 rounded-xl border border-[#D5930F]/30 bg-[#FFFCF5] p-3 text-xs leading-relaxed text-[#201C1A] sm:text-sm"
                     >
                       <AlertCircle
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#420F1D]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#4A2F04]"
                         aria-hidden="true"
                       />
                       <span>{point}</span>
@@ -73,16 +73,16 @@ export function AboutPageView({ locale }: { locale: Locale }) {
 
           {/* What VK GOLD Specializes In */}
           <div className="mt-16">
-            <h2 className="font-serif text-3xl font-semibold text-[#420F1D]">
+            <h2 className="text-3xl font-semibold text-[#4A2F04]">
               {t.whatWeDoTitle}
             </h2>
             <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
               {t.whatWeDoCards.map((card) => (
                 <div
                   key={card.title}
-                  className="rounded-3xl border border-[#C49A45]/35 bg-[#F8F2E7]/65 p-6 shadow-xs"
+                  className="rounded-3xl border border-[#D5930F]/35 bg-[#F8F2E7]/65 p-6 shadow-xs"
                 >
-                  <h3 className="font-serif text-xl font-semibold text-[#420F1D]">
+                  <h3 className="text-xl font-semibold text-[#4A2F04]">
                     {card.title}
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-[#5E5751]">
@@ -94,17 +94,17 @@ export function AboutPageView({ locale }: { locale: Locale }) {
           </div>
 
           {/* Guiding Principles */}
-          <div className="mt-16 rounded-3xl border border-[#C49A45]/40 bg-[#F8F2E7] p-6 sm:p-10">
-            <h2 className="font-serif text-3xl font-semibold text-[#420F1D]">
+          <div className="mt-16 rounded-3xl border border-[#D5930F]/40 bg-[#F8F2E7] p-6 sm:p-10">
+            <h2 className="text-3xl font-semibold text-[#4A2F04]">
               {t.valuesTitle}
             </h2>
             <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
               {t.values.map((val) => (
                 <div
                   key={val.title}
-                  className="rounded-2xl border border-[#C49A45]/35 bg-[#FFFCF5] p-5"
+                  className="rounded-2xl border border-[#D5930F]/35 bg-[#FFFCF5] p-5"
                 >
-                  <div className="flex items-center gap-2 text-sm font-bold text-[#420F1D]">
+                  <div className="flex items-center gap-2 text-sm font-bold text-[#4A2F04]">
                     <CheckCircle2 className="h-4 w-4 text-[#126E47]" aria-hidden="true" />
                     <span>{val.title}</span>
                   </div>

@@ -31,9 +31,9 @@ export function LegalPageView({
       <section className="bg-[#FFFCF5] py-12 sm:py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           {/* Mandatory Pre-Launch Business & Legal Counsel Review Banner */}
-          <div className="mb-10 flex items-start gap-3.5 rounded-3xl border border-[#855E13]/45 bg-[#F8F2E7] p-6 text-sm text-[#420F1D]">
+          <div className="mb-10 flex items-start gap-3.5 rounded-3xl border border-[#8B5A03]/45 bg-[#F8F2E7] p-6 text-sm text-[#4A2F04]">
             <AlertTriangle
-              className="mt-0.5 h-5 w-5 shrink-0 text-[#855E13]"
+              className="mt-0.5 h-5 w-5 shrink-0 text-[#8B5A03]"
               aria-hidden="true"
             />
             <div>
@@ -48,9 +48,9 @@ export function LegalPageView({
             {content.sections.map((section) => (
               <div
                 key={section.title}
-                className="rounded-2xl border border-[#C49A45]/30 bg-[#FFFCF5] p-6"
+                className="rounded-2xl border border-[#D5930F]/30 bg-[#FFFCF5] p-6"
               >
-                <h2 className="font-serif text-xl font-semibold text-[#420F1D] sm:text-2xl">
+                <h2 className="text-xl font-semibold text-[#4A2F04] sm:text-2xl">
                   {section.title}
                 </h2>
                 <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#5E5751] sm:text-base">

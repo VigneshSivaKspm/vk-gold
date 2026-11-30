@@ -14,7 +14,7 @@ export function FinalCtaSection({ locale }: { locale: Locale }) {
   const ctaLabel = getConsultationCtaLabel(locale);
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-[#420F1D] via-[#3A0D19] to-[#300B15] py-16 text-[#FFFCF5] sm:py-20 lg:py-24">
+    <section className="relative overflow-hidden bg-gradient-to-br from-[#4A2F04] via-[#3D2703] to-[#2E1D02] py-16 text-[#FFFCF5] sm:py-20 lg:py-24">
       <AmbientBackground variant="burgundy" />
 
       <div className="relative z-10 mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
@@ -39,13 +39,13 @@ export function FinalCtaSection({ locale }: { locale: Locale }) {
             variant="ghost"
             size="lg"
             href={getLocalizedPath("calculator", locale)}
-            className="border border-[#E7D1A2]/45 text-[#FFFCF5] hover:bg-[#300B15]"
+            className="border border-[#F9E29A]/45 text-[#FFFCF5] hover:bg-[#2E1D02]"
           >
             {dict.nav.calculator}
           </MagneticButton>
         </div>
 
-        <p className="mx-auto mt-7 max-w-2xl text-xs leading-relaxed text-[#E7D1A2]/85">
+        <p className="mx-auto mt-7 max-w-2xl text-xs leading-relaxed text-[#F9E29A]/85">
           {t.disclosure}
         </p>
       </div>

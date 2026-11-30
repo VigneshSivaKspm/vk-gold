@@ -41,14 +41,14 @@ export function ContactPageView({ locale }: { locale: Locale }) {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             {/* Enquiry Form Card */}
-            <div className="rounded-3xl border border-[#C49A45]/45 bg-[#FFFCF5] p-6 shadow-[0_24px_60px_-24px_rgba(66,15,29,0.16)] sm:p-8 lg:col-span-7">
+            <div className="rounded-3xl border border-[#D5930F]/45 bg-[#FFFCF5] p-6 shadow-[0_24px_60px_-24px_rgba(74,47,4,0.16)] sm:p-8 lg:col-span-7">
               <EnquiryForm locale={locale} />
             </div>
 
             {/* Verified Contact & Expectations Sidebar */}
             <div className="space-y-6 lg:col-span-5">
-              <div className="rounded-3xl border border-[#C49A45]/40 bg-[#F8F2E7] p-6 sm:p-8">
-                <h2 className="font-serif text-2xl font-semibold text-[#420F1D]">
+              <div className="rounded-3xl border border-[#D5930F]/40 bg-[#F8F2E7] p-6 sm:p-8">
+                <h2 className="text-2xl font-semibold text-[#4A2F04]">
                   {t.channelsTitle}
                 </h2>
 
@@ -56,8 +56,8 @@ export function ContactPageView({ locale }: { locale: Locale }) {
                   <ul className="mt-5 space-y-4 text-sm text-[#201C1A]">
                     {phoneHref && brandConfig.phone && (
                       <li className="flex items-start gap-3">
-                        <Phone className="mt-0.5 h-4 w-4 text-[#855E13]" aria-hidden="true" />
-                        <a href={phoneHref} className="font-semibold hover:text-[#420F1D]">
+                        <Phone className="mt-0.5 h-4 w-4 text-[#8B5A03]" aria-hidden="true" />
+                        <a href={phoneHref} className="font-semibold hover:text-[#4A2F04]">
                           {brandConfig.phone}
                         </a>
                       </li>
@@ -80,7 +80,7 @@ export function ContactPageView({ locale }: { locale: Locale }) {
                     )}
                     {emailHref && brandConfig.email && (
                       <li className="flex items-start gap-3">
-                        <Mail className="mt-0.5 h-4 w-4 text-[#855E13]" aria-hidden="true" />
+                        <Mail className="mt-0.5 h-4 w-4 text-[#8B5A03]" aria-hidden="true" />
                         <a href={emailHref} className="break-all font-medium">
                           {brandConfig.email}
                         </a>
@@ -88,26 +88,26 @@ export function ContactPageView({ locale }: { locale: Locale }) {
                     )}
                     {officeAddress && (
                       <li className="flex items-start gap-3">
-                        <MapPin className="mt-0.5 h-4 w-4 text-[#855E13]" aria-hidden="true" />
+                        <MapPin className="mt-0.5 h-4 w-4 text-[#8B5A03]" aria-hidden="true" />
                         <span>{officeAddress}</span>
                       </li>
                     )}
                     {businessHours && (
                       <li className="flex items-start gap-3">
-                        <Clock className="mt-0.5 h-4 w-4 text-[#855E13]" aria-hidden="true" />
+                        <Clock className="mt-0.5 h-4 w-4 text-[#8B5A03]" aria-hidden="true" />
                         <span>{businessHours}</span>
                       </li>
                     )}
                   </ul>
                 ) : (
-                  <p className="mt-3 rounded-2xl border border-[#C49A45]/30 bg-[#FFFCF5] p-4 text-xs leading-relaxed text-[#5E5751]">
+                  <p className="mt-3 rounded-2xl border border-[#D5930F]/30 bg-[#FFFCF5] p-4 text-xs leading-relaxed text-[#5E5751]">
                     {t.channelsUnavailableNotice}
                   </p>
                 )}
               </div>
 
-              <div className="rounded-3xl border border-[#C49A45]/40 bg-[#FFFCF5] p-6 sm:p-8">
-                <h2 className="font-serif text-2xl font-semibold text-[#420F1D]">
+              <div className="rounded-3xl border border-[#D5930F]/40 bg-[#FFFCF5] p-6 sm:p-8">
+                <h2 className="text-2xl font-semibold text-[#4A2F04]">
                   {t.expectationsTitle}
                 </h2>
                 <ul className="mt-4 space-y-3">

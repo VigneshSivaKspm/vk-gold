@@ -19,14 +19,14 @@ export function AmbientBackground({ variant = "mesh", className = "" }: AmbientB
             className="absolute -top-32 -right-24 h-[520px] w-[520px] rounded-full opacity-55"
             style={{
               background:
-                "radial-gradient(circle, rgba(231,209,162,0.52) 0%, rgba(248,242,231,0.18) 58%, transparent 75%)",
+                "radial-gradient(circle, rgba(249,226,154,0.52) 0%, rgba(248,242,231,0.18) 58%, transparent 75%)",
             }}
           />
           <div
             className="absolute -bottom-36 -left-24 h-[460px] w-[460px] rounded-full opacity-45"
             style={{
               background:
-                "radial-gradient(circle, rgba(196,154,69,0.2) 0%, rgba(231,209,162,0.12) 55%, transparent 76%)",
+                "radial-gradient(circle, rgba(213,147,15,0.2) 0%, rgba(249,226,154,0.12) 55%, transparent 76%)",
             }}
           />
           {/* Subtle rotating geometric compass rings */}
@@ -39,11 +39,11 @@ export function AmbientBackground({ variant = "mesh", className = "" }: AmbientB
               cx="200"
               cy="200"
               r="185"
-              stroke="#C49A45"
+              stroke="#D5930F"
               strokeWidth="0.75"
               strokeDasharray="6 10"
             />
-            <circle cx="200" cy="200" r="140" stroke="#855E13" strokeWidth="0.6" />
+            <circle cx="200" cy="200" r="140" stroke="#8B5A03" strokeWidth="0.6" />
           </svg>
         </>
       )}
@@ -72,10 +72,10 @@ export function AmbientBackground({ variant = "mesh", className = "" }: AmbientB
           />
           <defs>
             <linearGradient id="contourGold" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#C49A45" stopOpacity="0" />
-              <stop offset="35%" stopColor="#C49A45" stopOpacity="0.6" />
-              <stop offset="70%" stopColor="#855E13" stopOpacity="0.45" />
-              <stop offset="100%" stopColor="#C49A45" stopOpacity="0" />
+              <stop offset="0%" stopColor="#D5930F" stopOpacity="0" />
+              <stop offset="35%" stopColor="#D5930F" stopOpacity="0.6" />
+              <stop offset="70%" stopColor="#8B5A03" stopOpacity="0.45" />
+              <stop offset="100%" stopColor="#D5930F" stopOpacity="0" />
             </linearGradient>
           </defs>
         </svg>
@@ -87,14 +87,14 @@ export function AmbientBackground({ variant = "mesh", className = "" }: AmbientB
             className="absolute top-0 right-1/4 h-[360px] w-[480px] rounded-full opacity-35"
             style={{
               background:
-                "radial-gradient(circle, rgba(231,209,162,0.45) 0%, transparent 72%)",
+                "radial-gradient(circle, rgba(249,226,154,0.45) 0%, transparent 72%)",
             }}
           />
           <div
             className="absolute inset-0 opacity-[0.035]"
             style={{
               backgroundImage:
-                "linear-gradient(to right, #855e13 1px, transparent 1px), linear-gradient(to bottom, #855e13 1px, transparent 1px)",
+                "linear-gradient(to right, #8B5A03 1px, transparent 1px), linear-gradient(to bottom, #8B5A03 1px, transparent 1px)",
               backgroundSize: "72px 72px",
             }}
           />
@@ -107,9 +107,9 @@ export function AmbientBackground({ variant = "mesh", className = "" }: AmbientB
           viewBox="0 0 500 500"
           fill="none"
         >
-          <circle cx="250" cy="250" r="225" stroke="#C49A45" strokeWidth="1" strokeDasharray="3 9" />
-          <circle cx="250" cy="250" r="175" stroke="#420F1D" strokeWidth="0.7" />
-          <circle cx="250" cy="250" r="125" stroke="#C49A45" strokeWidth="0.8" strokeDasharray="10 6" />
+          <circle cx="250" cy="250" r="225" stroke="#D5930F" strokeWidth="1" strokeDasharray="3 9" />
+          <circle cx="250" cy="250" r="175" stroke="#7F5305" strokeWidth="0.7" />
+          <circle cx="250" cy="250" r="125" stroke="#D5930F" strokeWidth="0.8" strokeDasharray="10 6" />
         </svg>
       )}
 
@@ -119,14 +119,14 @@ export function AmbientBackground({ variant = "mesh", className = "" }: AmbientB
             className="absolute -top-28 left-1/4 h-[420px] w-[420px] rounded-full opacity-35"
             style={{
               background:
-                "radial-gradient(circle, rgba(196,154,69,0.38) 0%, rgba(231,209,162,0.08) 55%, transparent 75%)",
+                "radial-gradient(circle, rgba(213,147,15,0.38) 0%, rgba(249,226,154,0.08) 55%, transparent 75%)",
             }}
           />
           <div
             className="absolute -bottom-32 right-1/5 h-[380px] w-[380px] rounded-full opacity-25"
             style={{
               background:
-                "radial-gradient(circle, rgba(231,209,162,0.32) 0%, transparent 75%)",
+                "radial-gradient(circle, rgba(249,226,154,0.32) 0%, transparent 75%)",
             }}
           />
           <svg
@@ -138,11 +138,11 @@ export function AmbientBackground({ variant = "mesh", className = "" }: AmbientB
               cx="200"
               cy="200"
               r="175"
-              stroke="#E7D1A2"
+              stroke="#F9E29A"
               strokeWidth="0.8"
               strokeDasharray="6 12"
             />
-            <circle cx="200" cy="200" r="130" stroke="#C49A45" strokeWidth="0.6" />
+            <circle cx="200" cy="200" r="130" stroke="#D5930F" strokeWidth="0.6" />
           </svg>
         </>
       )}

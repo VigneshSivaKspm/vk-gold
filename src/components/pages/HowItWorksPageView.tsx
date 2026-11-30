@@ -22,10 +22,10 @@ export function HowItWorksPageView({ locale }: { locale: Locale }) {
 
       <HowItWorksSection locale={locale} showGuideCta={false} />
 
-      <section className="border-t border-[#C49A45]/25 bg-[#F8F2E7] py-14 sm:py-20">
+      <section className="border-t border-[#D5930F]/25 bg-[#F8F2E7] py-14 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl border border-[#C49A45]/45 bg-[#FFFCF5] p-6 shadow-sm sm:p-10">
-            <h2 className="font-serif text-2xl font-semibold text-[#420F1D] sm:text-3xl">
+          <div className="rounded-3xl border border-[#D5930F]/45 bg-[#FFFCF5] p-6 shadow-sm sm:p-10">
+            <h2 className="text-2xl font-semibold text-[#4A2F04] sm:text-3xl">
               {t.checklistTitle}
             </h2>
             <p className="mt-2 text-sm text-[#5E5751]">{t.checklistSubtitle}</p>
@@ -34,7 +34,7 @@ export function HowItWorksPageView({ locale }: { locale: Locale }) {
               {t.checklistItems.map((item) => (
                 <li
                   key={item}
-                  className="flex items-start gap-3 rounded-2xl border border-[#C49A45]/25 bg-[#F8F2E7]/65 p-4 text-sm text-[#201C1A]"
+                  className="flex items-start gap-3 rounded-2xl border border-[#D5930F]/25 bg-[#F8F2E7]/65 p-4 text-sm text-[#201C1A]"
                 >
                   <CheckCircle2
                     className="mt-0.5 h-4 w-4 shrink-0 text-[#126E47]"
@@ -45,8 +45,8 @@ export function HowItWorksPageView({ locale }: { locale: Locale }) {
               ))}
             </ul>
 
-            <div className="mt-6 flex items-start gap-3 rounded-2xl border border-[#420F1D]/25 bg-[#F8F2E7] p-4 text-xs leading-relaxed text-[#420F1D]">
-              <Lock className="mt-0.5 h-4 w-4 shrink-0 text-[#855E13]" aria-hidden="true" />
+            <div className="mt-6 flex items-start gap-3 rounded-2xl border border-[#7F5305]/25 bg-[#F8F2E7] p-4 text-xs leading-relaxed text-[#4A2F04]">
+              <Lock className="mt-0.5 h-4 w-4 shrink-0 text-[#8B5A03]" aria-hidden="true" />
               <span>{t.privacyReminder}</span>
             </div>
           </div>

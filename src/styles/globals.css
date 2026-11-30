@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-royal-burgundy: #420f1d;
-  --color-deep-maroon: #300b15;
-  --color-premium-gold: #c49a45;
-  --color-gold-accessible: #855e13;
-  --color-champagne-gold: #e7d1a2;
+  --color-deep-bronze: #4a2f04;
+  --color-darkest-bronze: #2e1d02;
+  --color-premium-gold: #D5930F;
+  --color-gold-accessible: #8B5A03;
+  --color-champagne-gold: #F9E29A;
   --color-ivory-white: #fffcf5;
   --color-warm-cream: #f8f2e7;
   --color-charcoal: #201c1a;
@@ -14,7 +14,6 @@
   --color-emerald-positive: #126e47;
   --color-shortfall-amber: #9a3412;
 
-  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
   --font-tamil: "Noto Sans Tamil", "Plus Jakarta Sans", system-ui, sans-serif;
 }
@@ -23,18 +22,18 @@
   --bg-ivory: #fffcf5;
   --bg-cream: #f8f2e7;
   --ink-charcoal: #201c1a;
-  --ink-burgundy: #420f1d;
-  --ink-maroon: #300b15;
+  --ink-bronze: #4a2f04;
+  --ink-bronze-dark: #2e1d02;
   --ink-muted: #5e5751;
-  --gold-primary: #c49a45;
-  --gold-champagne: #e7d1a2;
-  --gold-accessible: #855e13;
+  --gold-primary: #D5930F;
+  --gold-champagne: #F9E29A;
+  --gold-accessible: #8B5A03;
   --emerald-positive: #126e47;
 
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
-  --shadow-editorial: 0 18px 45px -20px rgba(66, 15, 29, 0.14);
+  --shadow-editorial: 0 18px 45px -20px rgba(74, 47, 4, 0.14);
   --shadow-card: 0 10px 30px -15px rgba(32, 28, 26, 0.08);
-  --shadow-gold-glow: 0 0 0 1px rgba(196, 154, 69, 0.3), 0 14px 36px -16px rgba(196, 154, 69, 0.28);
+  --shadow-gold-glow: 0 0 0 1px rgba(213, 147, 15, 0.3), 0 14px 36px -16px rgba(213, 147, 15, 0.28);
 }
 
 html {
@@ -74,41 +73,41 @@ html[lang="ta"] h3 {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, rgba(196, 154, 69, 0.65), rgba(66, 15, 29, 0.45));
+  background: linear-gradient(180deg, rgba(213, 147, 15, 0.65), rgba(74, 47, 4, 0.45));
   border-radius: 999px;
   border: 2px solid var(--bg-cream);
 }
 
 /* Keyboard accessibility focus ring */
 :focus-visible {
-  outline: 2px solid #855e13;
+  outline: 2px solid #8B5A03;
   outline-offset: 3px;
 }
 
 /* Editorial surface helpers */
 .surface-ivory-glass {
   background: rgba(255, 252, 245, 0.96);
-  border: 1px solid rgba(196, 154, 69, 0.28);
+  border: 1px solid rgba(213, 147, 15, 0.28);
 }
 
 .surface-cream-card {
   background: linear-gradient(160deg, #fffcf5 0%, #f8f2e7 100%);
-  border: 1px solid rgba(196, 154, 69, 0.3);
+  border: 1px solid rgba(213, 147, 15, 0.3);
   box-shadow: var(--shadow-card);
 }
 
 .gold-hairline {
   background: linear-gradient(
     90deg,
-    rgba(196, 154, 69, 0) 0%,
-    rgba(196, 154, 69, 0.65) 50%,
-    rgba(196, 154, 69, 0) 100%
+    rgba(213, 147, 15, 0) 0%,
+    rgba(213, 147, 15, 0.65) 50%,
+    rgba(213, 147, 15, 0) 100%
   );
   height: 1px;
 }
 
 .gold-gradient-text {
-  background: linear-gradient(125deg, #420f1d 0%, #855e13 48%, #c49a45 85%, #420f1d 100%);
+  background: linear-gradient(125deg, #4a2f04 0%, #8B5A03 48%, #D5930F 85%, #4a2f04 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -143,7 +142,7 @@ html[lang="ta"] h3 {
   background: linear-gradient(
     90deg,
     rgba(255, 255, 255, 0) 0%,
-    rgba(231, 209, 162, 0.35) 50%,
+    rgba(249, 226, 154, 0.35) 50%,
     rgba(255, 255, 255, 0) 100%
   );
   transform: translateX(-160%) skewX(-22deg);
@@ -192,7 +191,7 @@ input[type="range"].vk-slider {
   width: 100%;
   height: 7px;
   border-radius: 999px;
-  background: #e7d1a2;
+  background: #F9E29A;
   cursor: pointer;
 }
 
@@ -202,9 +201,9 @@ input[type="range"].vk-slider::-webkit-slider-thumb {
   width: 22px;
   height: 22px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #420f1d 0%, #c49a45 100%);
+  background: linear-gradient(135deg, #7F5305 0%, #D5930F 100%);
   border: 3px solid #fffcf5;
-  box-shadow: 0 4px 12px rgba(66, 15, 29, 0.28);
+  box-shadow: 0 4px 12px rgba(74, 47, 4, 0.28);
   transition: transform 0.2s var(--ease-editorial);
 }
 
@@ -216,9 +215,9 @@ input[type="range"].vk-slider::-moz-range-thumb {
   width: 22px;
   height: 22px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #420f1d 0%, #c49a45 100%);
+  background: linear-gradient(135deg, #7F5305 0%, #D5930F 100%);
   border: 3px solid #fffcf5;
-  box-shadow: 0 4px 12px rgba(66, 15, 29, 0.28);
+  box-shadow: 0 4px 12px rgba(74, 47, 4, 0.28);
 }
 
 /* ---------- Motion: CSS only, mostly opacity and transform ---------- */

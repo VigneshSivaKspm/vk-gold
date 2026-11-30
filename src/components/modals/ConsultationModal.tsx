@@ -40,12 +40,12 @@ export function ConsultationModal({ locale }: { locale: Locale }) {
           />
 
           {/* Modal Card */}
-          <div className="anim-pop relative z-10 max-h-[90vh] w-full max-w-xl overflow-y-auto overscroll-contain rounded-3xl border border-[#C49A45]/45 bg-[#FFFCF5] p-6 shadow-2xl sm:p-8">
-            <div className="flex items-start justify-between gap-4 border-b border-[#C49A45]/25 pb-4">
+          <div className="anim-pop relative z-10 max-h-[90vh] w-full max-w-xl overflow-y-auto overscroll-contain rounded-3xl border border-[#D5930F]/45 bg-[#FFFCF5] p-6 shadow-2xl sm:p-8">
+            <div className="flex items-start justify-between gap-4 border-b border-[#D5930F]/25 pb-4">
               <div>
                 <h2
                   id="vk-consultation-modal-title"
-                  className="font-serif text-2xl font-semibold text-[#420F1D]"
+                  className="text-2xl font-semibold text-[#4A2F04]"
                 >
                   {dict.enquiry.modalTitle}
                 </h2>
@@ -57,7 +57,7 @@ export function ConsultationModal({ locale }: { locale: Locale }) {
                 type="button"
                 onClick={closeModal}
                 aria-label={dict.enquiry.closeModal}
-                className="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[#C49A45]/40 bg-[#F8F2E7] text-[#420F1D] transition-colors hover:bg-[#E7D1A2]/45"
+                className="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[#D5930F]/40 bg-[#F8F2E7] text-[#4A2F04] transition-colors hover:bg-[#F9E29A]/45"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>

@@ -17,7 +17,7 @@ export function TopScrollIndicator() {
     <div
       ref={barRef}
       aria-hidden="true"
-      className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2.5px] origin-left bg-gradient-to-r from-[#420F1D] via-[#C49A45] to-[#E7D1A2]"
+      className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2.5px] origin-left bg-gradient-to-r from-[#7F5305] via-[#D5930F] to-[#F9E29A]"
       style={{ transform: "scaleX(0)" }}
     />
   );

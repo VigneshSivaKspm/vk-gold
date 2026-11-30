@@ -60,11 +60,11 @@ export function LanguageSwitch({
     <div
       role="group"
       aria-label={dict.nav.languageLabel}
-      className="relative inline-flex items-center rounded-full border border-[#C49A45]/45 bg-[#F8F2E7] p-1 shadow-inner"
+      className="relative inline-flex items-center rounded-full border border-[#D5930F]/45 bg-[#F8F2E7] p-1 shadow-inner"
     >
       {!compact && (
         <Globe
-          className="ml-2 mr-1 hidden h-3.5 w-3.5 text-[#855E13] sm:block"
+          className="ml-2 mr-1 hidden h-3.5 w-3.5 text-[#8B5A03] sm:block"
           aria-hidden="true"
         />
       )}
@@ -81,11 +81,11 @@ export function LanguageSwitch({
             aria-label={fullLabel}
             aria-pressed={isActive}
             className={`relative z-10 cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition-colors duration-200 ${
-              isActive ? "text-[#FFFCF5]" : "text-[#420F1D] hover:text-[#300B15]"
+              isActive ? "text-[#FFFCF5]" : "text-[#4A2F04] hover:text-[#2E1D02]"
             }`}
           >
             {isActive && (
-              <span className="anim-fade absolute inset-0 -z-10 rounded-full bg-[#420F1D] shadow-sm" />
+              <span className="anim-fade absolute inset-0 -z-10 rounded-full bg-[#7F5305] shadow-sm" />
             )}
             <span>{compact ? label : fullLabel}</span>
           </button>

@@ -28,13 +28,13 @@ export function SectionHeading({
         <span
           className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.14em] ${
             isBurgundy
-              ? "border-[#E7D1A2]/35 bg-[#300B15]/80 text-[#E7D1A2]"
-              : "border-[#C49A45]/45 bg-[#F8F2E7] text-[#420F1D]"
+              ? "border-[#F9E29A]/35 bg-[#5F3D03]/80 text-[#F9E29A]"
+              : "border-[#D5930F]/45 bg-[#F8F2E7] text-[#4A2F04]"
           }`}
         >
           <span
             aria-hidden="true"
-            className="h-1.5 w-1.5 rounded-full bg-[#C49A45]"
+            className="h-1.5 w-1.5 rounded-full bg-[#D5930F]"
           />
           {eyebrow}
         </span>
@@ -42,8 +42,8 @@ export function SectionHeading({
       </div>
 
       <h2
-        className={`font-serif text-3xl font-semibold tracking-tight sm:text-4xl lg:text-[2.65rem] ${
-          isBurgundy ? "text-[#FFFCF5]" : "text-[#420F1D]"
+        className={`text-3xl font-semibold tracking-tight sm:text-4xl lg:text-[2.65rem] ${
+          isBurgundy ? "text-[#FFFCF5]" : "text-[#4A2F04]"
         }`}
       >
         {title}

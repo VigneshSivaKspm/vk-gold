@@ -33,13 +33,13 @@ type MagneticButtonProps = ActionButtonProps | LinkButtonProps;
 function getVariantClasses(variant: ButtonVariant): string {
   switch (variant) {
     case "burgundy":
-      return "bg-[#420F1D] text-[#FFFCF5] border border-[#C49A45]/45 hover:bg-[#300B15] shadow-[0_12px_28px_-12px_rgba(66,15,29,0.55)]";
+      return "bg-[#7F5305] text-[#FFFCF5] border border-[#D5930F]/45 hover:bg-[#5F3D03] shadow-[0_12px_28px_-12px_rgba(74,47,4,0.55)]";
     case "gold":
-      return "bg-[#FFFCF5] text-[#420F1D] border border-[#C49A45]/75 hover:bg-[#F8F2E7] hover:border-[#855E13] shadow-[0_8px_22px_-12px_rgba(196,154,69,0.35)]";
+      return "bg-[#FFFCF5] text-[#4A2F04] border border-[#D5930F]/75 hover:bg-[#F8F2E7] hover:border-[#8B5A03] shadow-[0_8px_22px_-12px_rgba(213,147,15,0.35)]";
     case "ivory":
-      return "bg-[#FFFCF5] text-[#420F1D] border border-[#E7D1A2] hover:bg-[#F8F2E7] shadow-[0_12px_30px_-10px_rgba(0,0,0,0.35)]";
+      return "bg-[#FFFCF5] text-[#4A2F04] border border-[#F9E29A] hover:bg-[#F8F2E7] shadow-[0_12px_30px_-10px_rgba(0,0,0,0.35)]";
     case "ghost":
-      return "bg-transparent text-[#420F1D] border border-transparent hover:bg-[#F8F2E7]/80";
+      return "bg-transparent text-[#4A2F04] border border-transparent hover:bg-[#F8F2E7]/80";
   }
 }
 
@@ -75,7 +75,7 @@ export function MagneticButton(props: MagneticButtonProps) {
     },
   );
 
-  const baseStyles = `group relative inline-flex items-center justify-center gap-2.5 rounded-full font-semibold tracking-[0.01em] transition-colors duration-200 cursor-pointer select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#855E13] ${getVariantClasses(
+  const baseStyles = `group relative inline-flex items-center justify-center gap-2.5 rounded-full font-semibold tracking-[0.01em] transition-colors duration-200 cursor-pointer select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8B5A03] ${getVariantClasses(
     variant,
   )} ${getSizeClasses(size)} ${className}`;
 

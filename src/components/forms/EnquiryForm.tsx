@@ -139,12 +139,12 @@ export function EnquiryForm({
         <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#126E47]/12 text-[#126E47]">
           <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
         </div>
-        <h3 className="mt-4 font-serif text-2xl font-semibold text-[#420F1D]">
+        <h3 className="mt-4 text-2xl font-semibold text-[#4A2F04]">
           {t.successTitle}
         </h3>
         <p className="mt-2 text-sm text-[#5E5751]">{serverResponse.message}</p>
         {serverResponse.referenceId && (
-          <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-[#C49A45]/45 bg-[#F8F2E7] px-4 py-1.5 text-xs font-semibold text-[#420F1D]">
+          <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-[#D5930F]/45 bg-[#F8F2E7] px-4 py-1.5 text-xs font-semibold text-[#4A2F04]">
             <span>{t.successReferenceLabel}:</span>
             <span className="font-mono">{serverResponse.referenceId}</span>
           </div>
@@ -190,13 +190,13 @@ export function EnquiryForm({
   ];
 
   const inputBaseClass =
-    "mt-1.5 w-full rounded-xl border border-[#C49A45]/40 bg-[#FFFCF5] px-4 py-2.5 text-sm text-[#201C1A] placeholder:text-[#716A64]/75 transition-colors focus:border-[#420F1D] focus:outline-none focus:ring-2 focus:ring-[#C49A45]/30";
+    "mt-1.5 w-full rounded-xl border border-[#D5930F]/40 bg-[#FFFCF5] px-4 py-2.5 text-sm text-[#201C1A] placeholder:text-[#716A64]/75 transition-colors focus:border-[#7F5305] focus:outline-none focus:ring-2 focus:ring-[#D5930F]/30";
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-5">
       {/* Privacy Guard Banner */}
-      <div className="flex items-start gap-2.5 rounded-xl border border-[#C49A45]/35 bg-[#F8F2E7] p-3 text-xs leading-relaxed text-[#420F1D]">
-        <Lock className="mt-0.5 h-4 w-4 shrink-0 text-[#855E13]" aria-hidden="true" />
+      <div className="flex items-start gap-2.5 rounded-xl border border-[#D5930F]/35 bg-[#F8F2E7] p-3 text-xs leading-relaxed text-[#4A2F04]">
+        <Lock className="mt-0.5 h-4 w-4 shrink-0 text-[#8B5A03]" aria-hidden="true" />
         <span>{t.securityNotice}</span>
       </div>
 
@@ -207,8 +207,8 @@ export function EnquiryForm({
           onClick={() => setStep(1)}
           className={`cursor-pointer rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-colors ${
             step === 1
-              ? "border-[#420F1D] bg-[#420F1D] text-[#FFFCF5]"
-              : "border-[#C49A45]/35 bg-[#FFFCF5] text-[#5E5751]"
+              ? "border-[#7F5305] bg-[#7F5305] text-[#FFFCF5]"
+              : "border-[#D5930F]/35 bg-[#FFFCF5] text-[#5E5751]"
           }`}
         >
           1. {t.steps.step1Title}
@@ -218,8 +218,8 @@ export function EnquiryForm({
           onClick={handleNextStep}
           className={`cursor-pointer rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-colors ${
             step === 2
-              ? "border-[#420F1D] bg-[#420F1D] text-[#FFFCF5]"
-              : "border-[#C49A45]/35 bg-[#FFFCF5] text-[#5E5751]"
+              ? "border-[#7F5305] bg-[#7F5305] text-[#FFFCF5]"
+              : "border-[#D5930F]/35 bg-[#FFFCF5] text-[#5E5751]"
           }`}
         >
           2. {t.steps.step2Title}
@@ -243,7 +243,7 @@ export function EnquiryForm({
             <div>
               <label
                 htmlFor="enquiry-fullName"
-                className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
               >
                 {t.fields.fullName.label} *
               </label>
@@ -266,7 +266,7 @@ export function EnquiryForm({
             <div>
               <label
                 htmlFor="enquiry-mobileNumber"
-                className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
               >
                 {t.fields.mobileNumber.label} *
               </label>
@@ -293,7 +293,7 @@ export function EnquiryForm({
             <div>
               <label
                 htmlFor="enquiry-cityOrDistrict"
-                className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
               >
                 {t.fields.cityOrDistrict.label} *
               </label>
@@ -331,7 +331,7 @@ export function EnquiryForm({
               <div>
                 <label
                   htmlFor="enquiry-provider"
-                  className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                  className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
                 >
                   {t.fields.existingLoanProvider.label} *
                 </label>
@@ -351,7 +351,7 @@ export function EnquiryForm({
               <div>
                 <label
                   htmlFor="enquiry-amount"
-                  className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                  className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
                 >
                   {t.fields.existingLoanAmount.label}{" "}
                   <span className="font-normal text-[#716A64]">
@@ -379,7 +379,7 @@ export function EnquiryForm({
               <div>
                 <label
                   htmlFor="enquiry-service"
-                  className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                  className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
                 >
                   {t.fields.requiredService.label} *
                 </label>
@@ -399,7 +399,7 @@ export function EnquiryForm({
               <div>
                 <label
                   htmlFor="enquiry-time"
-                  className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                  className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
                 >
                   {t.fields.preferredContactTime.label} *
                 </label>
@@ -420,7 +420,7 @@ export function EnquiryForm({
             <div>
               <label
                 htmlFor="enquiry-message"
-                className="block text-xs font-semibold uppercase tracking-wide text-[#420F1D]"
+                className="block text-xs font-semibold uppercase tracking-wide text-[#4A2F04]"
               >
                 {t.fields.message.label}{" "}
                 <span className="font-normal text-[#716A64]">
@@ -445,7 +445,7 @@ export function EnquiryForm({
               <input
                 id="enquiry-consent"
                 type="checkbox"
-                className="mt-1 h-4 w-4 cursor-pointer rounded border-[#C49A45] text-[#420F1D] focus:ring-[#855E13]"
+                className="mt-1 h-4 w-4 cursor-pointer rounded border-[#D5930F] text-[#4A2F04] focus:ring-[#8B5A03]"
                 {...register("consentAccepted")}
               />
               <label
@@ -455,7 +455,7 @@ export function EnquiryForm({
                 {t.fields.consent}{" "}
                 <Link
                   to={getLocalizedPath("privacy", locale)}
-                  className="font-semibold text-[#420F1D] underline"
+                  className="font-semibold text-[#4A2F04] underline"
                 >
                   {dict.nav.privacy}
                 </Link>
@@ -473,13 +473,13 @@ export function EnquiryForm({
                 role="alert"
                 className={`rounded-xl border p-3.5 text-xs leading-relaxed ${
                   serverResponse.code === "BACKEND_NOT_CONFIGURED"
-                    ? "border-[#C49A45]/60 bg-[#F8F2E7] text-[#420F1D]"
+                    ? "border-[#D5930F]/60 bg-[#F8F2E7] text-[#4A2F04]"
                     : "border-[#9A3412]/40 bg-[#FFF5F5] text-[#9A3412]"
                 }`}
               >
                 <div className="flex items-start gap-2.5">
                   {serverResponse.code === "BACKEND_NOT_CONFIGURED" ? (
-                    <ServerOff className="mt-0.5 h-4 w-4 shrink-0 text-[#855E13]" aria-hidden="true" />
+                    <ServerOff className="mt-0.5 h-4 w-4 shrink-0 text-[#8B5A03]" aria-hidden="true" />
                   ) : (
                     <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
                   )}
@@ -503,7 +503,7 @@ export function EnquiryForm({
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="cursor-pointer rounded-full border border-[#C49A45]/45 px-5 py-2.5 text-sm font-semibold text-[#420F1D] transition-colors hover:bg-[#F8F2E7]"
+                className="cursor-pointer rounded-full border border-[#D5930F]/45 px-5 py-2.5 text-sm font-semibold text-[#4A2F04] transition-colors hover:bg-[#F8F2E7]"
               >
                 {t.steps.prevStep}
               </button>

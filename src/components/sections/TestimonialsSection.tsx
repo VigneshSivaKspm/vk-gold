@@ -47,16 +47,16 @@ export function TestimonialsSection({
           align="center"
         />
 
-        <div className="mt-10 rounded-3xl border border-[#C49A45]/45 bg-[#F8F2E7] p-6 shadow-sm sm:p-10">
+        <div className="mt-10 rounded-3xl border border-[#D5930F]/45 bg-[#F8F2E7] p-6 shadow-sm sm:p-10">
           <div className="flex items-center justify-between">
-            <Quote className="h-8 w-8 text-[#C49A45]" aria-hidden="true" />
+            <Quote className="h-8 w-8 text-[#D5930F]" aria-hidden="true" />
             {count > 1 && (
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setPaused((p) => !p)}
                   aria-label={paused ? t.playLabel : t.pauseLabel}
-                  className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#C49A45]/45 bg-[#FFFCF5] text-[#420F1D]"
+                  className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#D5930F]/45 bg-[#FFFCF5] text-[#4A2F04]"
                 >
                   {paused ? (
                     <Play className="h-4 w-4" aria-hidden="true" />
@@ -68,7 +68,7 @@ export function TestimonialsSection({
                   type="button"
                   onClick={() => setIndex((prev) => (prev - 1 + count) % count)}
                   aria-label={t.prevLabel}
-                  className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#C49A45]/45 bg-[#FFFCF5] text-[#420F1D]"
+                  className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#D5930F]/45 bg-[#FFFCF5] text-[#4A2F04]"
                 >
                   <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                 </button>
@@ -76,7 +76,7 @@ export function TestimonialsSection({
                   type="button"
                   onClick={() => setIndex((prev) => (prev + 1) % count)}
                   aria-label={t.nextLabel}
-                  className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#C49A45]/45 bg-[#FFFCF5] text-[#420F1D]"
+                  className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#D5930F]/45 bg-[#FFFCF5] text-[#4A2F04]"
                 >
                   <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </button>
@@ -85,16 +85,16 @@ export function TestimonialsSection({
           </div>
 
             <div key={currentItem.id} className="anim-fade-up mt-6">
-              <blockquote className="font-serif text-xl leading-relaxed text-[#420F1D] sm:text-2xl">
+              <blockquote className="text-xl leading-relaxed text-[#4A2F04] sm:text-2xl">
                 “{locale === "ta" ? currentItem.quoteTa : currentItem.quoteEn}”
               </blockquote>
               <div className="mt-5 flex flex-wrap items-center gap-2 text-sm">
-                <span className="font-bold text-[#420F1D]">
+                <span className="font-bold text-[#4A2F04]">
                   {currentItem.customerName}
                 </span>
-                <span className="text-[#855E13]">·</span>
+                <span className="text-[#8B5A03]">·</span>
                 <span className="text-[#5E5751]">{currentItem.location}</span>
-                <span className="rounded-full border border-[#C49A45]/40 bg-[#FFFCF5] px-2.5 py-0.5 text-xs font-medium text-[#855E13]">
+                <span className="rounded-full border border-[#D5930F]/40 bg-[#FFFCF5] px-2.5 py-0.5 text-xs font-medium text-[#8B5A03]">
                   {currentItem.serviceUsed}
                 </span>
               </div>

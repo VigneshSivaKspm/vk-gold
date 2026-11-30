@@ -30,7 +30,7 @@ export function TiltCard({ children, className = "" }: TiltCardProps) {
         className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover/tilt:opacity-100 motion-reduce:hidden"
         style={{
           background:
-            "radial-gradient(360px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(231, 209, 162, 0.32), transparent 62%)",
+            "radial-gradient(360px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(249, 226, 154, 0.32), transparent 62%)",
         }}
       />
       <div className="relative z-10 h-full">{children}</div>

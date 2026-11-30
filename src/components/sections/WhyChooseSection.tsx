@@ -58,10 +58,10 @@ export function WhyChooseSection({ locale }: { locale: Locale }) {
                 <TiltCard
                   className={`h-full rounded-3xl border p-6 ${
                     idx === 0
-                      ? "border-[#C49A45]/55 bg-gradient-to-br from-[#F8F2E7] to-[#FFFCF5]"
+                      ? "border-[#D5930F]/55 bg-gradient-to-br from-[#F8F2E7] to-[#FFFCF5]"
                       : isFullWidthBanner
-                        ? "border-[#C49A45]/45 bg-gradient-to-r from-[#F8F2E7] via-[#FFFCF5] to-[#F8F2E7]"
-                        : "border-[#C49A45]/30 bg-[#FFFCF5] hover:border-[#C49A45]/65"
+                        ? "border-[#D5930F]/45 bg-gradient-to-r from-[#F8F2E7] via-[#FFFCF5] to-[#F8F2E7]"
+                        : "border-[#D5930F]/30 bg-[#FFFCF5] hover:border-[#D5930F]/65"
                   }`}
                 >
                   <div
@@ -71,15 +71,15 @@ export function WhyChooseSection({ locale }: { locale: Locale }) {
                   >
                     <div className={isFullWidthBanner ? "max-w-3xl" : ""}>
                       <div className="flex items-center justify-between gap-3">
-                        <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#C49A45]/45 bg-[#F8F2E7] text-[#420F1D]">
+                        <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#D5930F]/45 bg-[#F8F2E7] text-[#4A2F04]">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </span>
-                        <span className="rounded-full border border-[#C49A45]/35 bg-[#FFFCF5] px-3 py-0.5 text-[11px] font-semibold text-[#855E13]">
+                        <span className="rounded-full border border-[#D5930F]/35 bg-[#FFFCF5] px-3 py-0.5 text-[11px] font-semibold text-[#8B5A03]">
                           {pillar.accentLabel}
                         </span>
                       </div>
 
-                      <h3 className="mt-4 font-serif text-xl font-semibold text-[#420F1D]">
+                      <h3 className="mt-4 text-xl font-semibold text-[#4A2F04]">
                         {pillar.title}
                       </h3>
                       <p className="mt-2 text-sm leading-relaxed text-[#5E5751]">
@@ -88,7 +88,7 @@ export function WhyChooseSection({ locale }: { locale: Locale }) {
                     </div>
 
                     {isFullWidthBanner && (
-                      <div className="hidden items-center gap-2 rounded-2xl border border-[#C49A45]/35 bg-[#FFFCF5] px-4 py-3 text-xs font-semibold text-[#420F1D] lg:flex">
+                      <div className="hidden items-center gap-2 rounded-2xl border border-[#D5930F]/35 bg-[#FFFCF5] px-4 py-3 text-xs font-semibold text-[#4A2F04] lg:flex">
                         <span className="h-2 w-2 rounded-full bg-[#126E47]" />
                         <span>English & தமிழ் Consultation</span>
                       </div>

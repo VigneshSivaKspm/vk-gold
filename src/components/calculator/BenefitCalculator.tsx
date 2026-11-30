@@ -48,12 +48,12 @@ function SliderNumericControl({
   const progressPct = Math.min(100, Math.max(0, ((value - min) / (max - min)) * 100));
 
   return (
-    <div className="rounded-2xl border border-[#C49A45]/30 bg-[#FFFCF5] p-4 transition-colors hover:border-[#C49A45]/60">
+    <div className="rounded-2xl border border-[#D5930F]/30 bg-[#FFFCF5] p-4 transition-colors hover:border-[#D5930F]/60">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <label htmlFor={id} className="text-sm font-semibold text-[#420F1D]">
+        <label htmlFor={id} className="text-sm font-semibold text-[#4A2F04]">
           {label}
         </label>
-        <span className="rounded-full border border-[#C49A45]/40 bg-[#F8F2E7] px-3 py-0.5 text-xs font-bold tabular-nums text-[#420F1D]">
+        <span className="rounded-full border border-[#D5930F]/40 bg-[#F8F2E7] px-3 py-0.5 text-xs font-bold tabular-nums text-[#4A2F04]">
           {formattedBadge}
         </span>
       </div>
@@ -72,7 +72,7 @@ function SliderNumericControl({
             onChange={(e) => onChange(Number(e.target.value))}
             className="vk-slider"
             style={{
-              background: `linear-gradient(90deg, #420F1D 0%, #C49A45 ${progressPct}%, #E7D1A2 ${progressPct}%)`,
+              background: `linear-gradient(90deg, #7F5305 0%, #D5930F ${progressPct}%, #F9E29A ${progressPct}%)`,
             }}
           />
           <div className="mt-1 flex justify-between text-[11px] tabular-nums text-[#716A64]">
@@ -85,7 +85,7 @@ function SliderNumericControl({
           <div className="relative flex items-center">
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute left-3 text-xs font-semibold text-[#855E13]"
+              className="pointer-events-none absolute left-3 text-xs font-semibold text-[#8B5A03]"
             >
               {unit === "currency" ? "₹" : "%"}
             </span>
@@ -100,7 +100,7 @@ function SliderNumericControl({
                 const raw = e.target.value;
                 onChange(raw === "" ? 0 : Number(raw));
               }}
-              className="w-full rounded-xl border border-[#C49A45]/45 bg-[#F8F2E7]/65 py-2 pl-7 pr-3 text-right text-sm font-semibold tabular-nums text-[#201C1A] focus:border-[#420F1D] focus:bg-[#FFFCF5] focus:outline-none focus:ring-2 focus:ring-[#C49A45]/30"
+              className="w-full rounded-xl border border-[#D5930F]/45 bg-[#F8F2E7]/65 py-2 pl-7 pr-3 text-right text-sm font-semibold tabular-nums text-[#201C1A] focus:border-[#7F5305] focus:bg-[#FFFCF5] focus:outline-none focus:ring-2 focus:ring-[#D5930F]/30"
             />
           </div>
         </div>
@@ -159,13 +159,13 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
   };
 
   return (
-    <div className="rounded-3xl border border-[#C49A45]/40 bg-gradient-to-br from-[#FFFCF5] via-[#FFFDF8] to-[#F8F2E7] p-5 shadow-[0_24px_60px_-24px_rgba(66,15,29,0.16)] sm:p-8 lg:p-10">
+    <div className="rounded-3xl border border-[#D5930F]/40 bg-gradient-to-br from-[#FFFCF5] via-[#FFFDF8] to-[#F8F2E7] p-5 shadow-[0_24px_60px_-24px_rgba(74,47,4,0.16)] sm:p-8 lg:p-10">
       {/* Top Illustrative Warning Banner */}
-      <div className="mb-8 flex flex-col justify-between gap-4 rounded-2xl border border-[#C49A45]/40 bg-[#F8F2E7] p-4 sm:flex-row sm:items-center">
+      <div className="mb-8 flex flex-col justify-between gap-4 rounded-2xl border border-[#D5930F]/40 bg-[#F8F2E7] p-4 sm:flex-row sm:items-center">
         <div className="flex items-start gap-3">
-          <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#855E13]" aria-hidden="true" />
+          <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#8B5A03]" aria-hidden="true" />
           <div>
-            <h3 className="text-sm font-bold text-[#420F1D]">
+            <h3 className="text-sm font-bold text-[#4A2F04]">
               {t.illustrativeNoticeTitle}
             </h3>
             <p className="mt-1 text-xs leading-relaxed text-[#5E5751]">
@@ -176,7 +176,7 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
         <button
           type="button"
           onClick={resetInputs}
-          className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 self-start rounded-full border border-[#C49A45]/50 bg-[#FFFCF5] px-3.5 py-2 text-xs font-semibold text-[#420F1D] transition-colors hover:bg-[#E7D1A2]/35 sm:self-center"
+          className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 self-start rounded-full border border-[#D5930F]/50 bg-[#FFFCF5] px-3.5 py-2 text-xs font-semibold text-[#4A2F04] transition-colors hover:bg-[#F9E29A]/35 sm:self-center"
         >
           <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
           <span>{t.actions.reset}</span>
@@ -282,7 +282,7 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
 
                 <div
                   data-testid="calc-primary-result"
-                  className={`mt-3 font-serif text-3xl font-bold tabular-nums sm:text-4xl ${
+                  className={`mt-3 text-3xl font-bold tabular-nums sm:text-4xl ${
                     output.isShortfall ? "text-[#9A3412]" : "text-[#126E47]"
                   }`}
                 >
@@ -310,7 +310,7 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
               </div>
               <div>
                 <div className="text-[#5E5751]">{t.outputs.newLoanLabel}</div>
-                <div className="mt-1 font-bold tabular-nums text-[#420F1D]">
+                <div className="mt-1 font-bold tabular-nums text-[#4A2F04]">
                   {formatINR(output.newEstimatedLoanAmount)}
                 </div>
               </div>
@@ -324,21 +324,21 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
           </div>
 
           {/* Interactive Stacked Allocation Bar */}
-          <div className="rounded-2xl border border-[#C49A45]/30 bg-[#FFFCF5] p-5">
-            <div className="text-xs font-bold uppercase tracking-wider text-[#420F1D]">
+          <div className="rounded-2xl border border-[#D5930F]/30 bg-[#FFFCF5] p-5">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#4A2F04]">
               {t.outputs.chartTitle}
             </div>
 
-            <div className="mt-3 flex h-5 w-full overflow-hidden rounded-full bg-[#F8F2E7] p-0.5 ring-1 ring-[#C49A45]/30">
+            <div className="mt-3 flex h-5 w-full overflow-hidden rounded-full bg-[#F8F2E7] p-0.5 ring-1 ring-[#D5930F]/30">
               <div
                 style={{ width: `${Math.min(100, settlementPct)}%` }}
-                className="h-full rounded-l-full bg-[#420F1D] transition-[width] duration-200"
+                className="h-full rounded-l-full bg-[#4A2F04] transition-[width] duration-200"
                 title={t.outputs.chartSettlementBar}
               />
               {chargesPct > 0 && (
                 <div
                   style={{ width: `${Math.min(100 - settlementPct, chargesPct)}%` }}
-                  className="h-full bg-[#C49A45] transition-[width] duration-200"
+                  className="h-full bg-[#D5930F] transition-[width] duration-200"
                   title={t.outputs.chartChargesBar}
                 />
               )}
@@ -360,11 +360,11 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
 
             <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-[#5E5751]">
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#420F1D]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#4A2F04]" />
                 {t.outputs.chartSettlementBar} ({formatINR(output.existingSettlementAmount)})
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#C49A45]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#D5930F]" />
                 {t.outputs.chartChargesBar} ({formatINR(output.applicableCharges)})
               </span>
               {output.isShortfall ? (
@@ -382,8 +382,8 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
           </div>
 
           {/* Comparable Annual Simple Interest Comparison */}
-          <div className="rounded-2xl border border-[#C49A45]/30 bg-[#FFFCF5] p-5">
-            <h4 className="text-sm font-bold text-[#420F1D]">
+          <div className="rounded-2xl border border-[#D5930F]/30 bg-[#FFFCF5] p-5">
+            <h4 className="text-sm font-bold text-[#4A2F04]">
               {t.outputs.comparableInterestTitle}
             </h4>
             <p className="mt-1 text-xs leading-relaxed text-[#5E5751]">
@@ -401,7 +401,7 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
                 </div>
                 <div className="mt-1.5 h-2.5 w-full overflow-hidden rounded-full bg-[#F8F2E7]">
                   <div
-                    className="h-full rounded-full bg-[#420F1D]/75 transition-[width] duration-200"
+                    className="h-full rounded-full bg-[#7F5305]/75 transition-[width] duration-200"
                     style={{
                       width: `${Math.min(
                         100,
@@ -450,8 +450,8 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
                 </div>
               </div>
 
-              <div className="flex items-center justify-between rounded-xl border border-[#C49A45]/30 bg-[#F8F2E7] px-3.5 py-2.5 text-xs">
-                <span className="inline-flex items-center gap-1.5 font-semibold text-[#420F1D]">
+              <div className="flex items-center justify-between rounded-xl border border-[#D5930F]/30 bg-[#F8F2E7] px-3.5 py-2.5 text-xs">
+                <span className="inline-flex items-center gap-1.5 font-semibold text-[#4A2F04]">
                   {comparableSaved ? (
                     <TrendingDown className="h-4 w-4 text-[#126E47]" aria-hidden="true" />
                   ) : (
@@ -470,7 +470,7 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
                 </span>
               </div>
 
-              <div className="flex items-center justify-between border-t border-[#C49A45]/20 pt-2.5 text-xs text-[#5E5751]">
+              <div className="flex items-center justify-between border-t border-[#D5930F]/20 pt-2.5 text-xs text-[#5E5751]">
                 <span>{t.outputs.fullNewLoanInterestLabel}</span>
                 <span className="font-bold tabular-nums text-[#201C1A]">
                   {formatINR(output.proposedAnnualInterestOnNewLoan)}
@@ -480,8 +480,8 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
 
             {/* Honest Warning if total interest is higher despite lower percentage rate */}
             {output.higherTotalInterestDespiteLowerRate && (
-              <div className="mt-3 rounded-xl border border-[#C49A45]/50 bg-[#FFF8EC] p-3 text-xs leading-relaxed text-[#420F1D]">
-                <div className="font-bold text-[#855E13]">
+              <div className="mt-3 rounded-xl border border-[#D5930F]/50 bg-[#FFF8EC] p-3 text-xs leading-relaxed text-[#4A2F04]">
+                <div className="font-bold text-[#8B5A03]">
                   {t.outputs.principalWarningTitle}
                 </div>
                 <p className="mt-1 text-[#5E5751]">{t.outputs.principalWarningBody}</p>
@@ -490,8 +490,8 @@ export function BenefitCalculator({ locale }: { locale: Locale }) {
           </div>
 
           {/* Calculation Formula Explanation & CTA */}
-          <div className="rounded-2xl border border-[#C49A45]/25 bg-[#FFFCF5] p-4 text-xs leading-relaxed text-[#5E5751]">
-            <div className="font-semibold text-[#420F1D]">
+          <div className="rounded-2xl border border-[#D5930F]/25 bg-[#FFFCF5] p-4 text-xs leading-relaxed text-[#5E5751]">
+            <div className="font-semibold text-[#4A2F04]">
               {t.outputs.explanationHeading}
             </div>
             <p className="mt-1">{t.outputs.explanationFormula}</p>

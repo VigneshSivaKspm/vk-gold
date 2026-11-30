@@ -35,22 +35,22 @@ export function ProblemSection({ locale }: { locale: Locale }) {
                   aria-pressed={isSelected}
                   className={`group flex w-full cursor-pointer items-start justify-between gap-4 rounded-2xl border p-4 text-left transition-colors duration-200 sm:p-5 ${
                     isSelected
-                      ? "border-[#420F1D] bg-[#F8F2E7] shadow-[0_12px_30px_-18px_rgba(66,15,29,0.28)]"
-                      : "border-[#C49A45]/30 bg-[#FFFCF5] hover:border-[#C49A45]/70 hover:bg-[#F8F2E7]/50"
+                      ? "border-[#7F5305] bg-[#F8F2E7] shadow-[0_12px_30px_-18px_rgba(74,47,4,0.28)]"
+                      : "border-[#D5930F]/30 bg-[#FFFCF5] hover:border-[#D5930F]/70 hover:bg-[#F8F2E7]/50"
                   }`}
                 >
                   <div className="flex items-start gap-3.5">
                     <span
                       className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-bold transition-colors ${
                         isSelected
-                          ? "bg-[#420F1D] text-[#E7D1A2]"
-                          : "border border-[#C49A45]/45 bg-[#F8F2E7] text-[#420F1D]"
+                          ? "bg-[#7F5305] text-[#F9E29A]"
+                          : "border border-[#D5930F]/45 bg-[#F8F2E7] text-[#4A2F04]"
                       }`}
                     >
                       {idx + 1}
                     </span>
                     <div>
-                      <div className="text-base font-semibold text-[#420F1D]">
+                      <div className="text-base font-semibold text-[#4A2F04]">
                         {item.title}
                       </div>
                       <p className="mt-1 text-xs leading-relaxed text-[#5E5751]">
@@ -61,8 +61,8 @@ export function ProblemSection({ locale }: { locale: Locale }) {
                   <ArrowRight
                     className={`mt-1 h-4 w-4 shrink-0 transition-transform ${
                       isSelected
-                        ? "translate-x-0.5 text-[#420F1D]"
-                        : "text-[#855E13] opacity-60 group-hover:translate-x-0.5 group-hover:opacity-100"
+                        ? "translate-x-0.5 text-[#4A2F04]"
+                        : "text-[#8B5A03] opacity-60 group-hover:translate-x-0.5 group-hover:opacity-100"
                     }`}
                     aria-hidden="true"
                   />
@@ -77,19 +77,19 @@ export function ProblemSection({ locale }: { locale: Locale }) {
             {activeItem && (
                 <div
                   key={activeItem.id}
-                  className="anim-fade-up rounded-3xl border border-[#C49A45]/45 bg-gradient-to-br from-[#F8F2E7] to-[#FFFCF5] p-6 shadow-[0_24px_50px_-24px_rgba(66,15,29,0.2)] sm:p-8"
+                  className="anim-fade-up rounded-3xl border border-[#D5930F]/45 bg-gradient-to-br from-[#F8F2E7] to-[#FFFCF5] p-6 shadow-[0_24px_50px_-24px_rgba(74,47,4,0.2)] sm:p-8"
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#C49A45]/25 pb-4">
-                    <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#855E13]">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D5930F]/25 pb-4">
+                    <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#8B5A03]">
                       <Layers className="h-4 w-4" aria-hidden="true" />
                       {t.diagnosticLabel}
                     </span>
-                    <span className="rounded-full border border-[#420F1D]/20 bg-[#420F1D]/8 px-3 py-1 text-xs font-semibold text-[#420F1D]">
+                    <span className="rounded-full border border-[#7F5305]/20 bg-[#7F5305]/8 px-3 py-1 text-xs font-semibold text-[#4A2F04]">
                       {activeItem.impactTag}
                     </span>
                   </div>
 
-                  <h3 className="mt-5 font-serif text-2xl font-semibold text-[#420F1D]">
+                  <h3 className="mt-5 text-2xl font-semibold text-[#4A2F04]">
                     {activeItem.title}
                   </h3>
 
@@ -98,9 +98,9 @@ export function ProblemSection({ locale }: { locale: Locale }) {
                   </p>
 
                   {/* Calm Editorial Comparison Diagram */}
-                  <div className="mt-6 rounded-2xl border border-[#C49A45]/30 bg-[#FFFCF5] p-4">
-                    <div className="flex items-center gap-2 text-xs font-semibold text-[#420F1D]">
-                      <AlertCircle className="h-4 w-4 text-[#855E13]" aria-hidden="true" />
+                  <div className="mt-6 rounded-2xl border border-[#D5930F]/30 bg-[#FFFCF5] p-4">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-[#4A2F04]">
+                      <AlertCircle className="h-4 w-4 text-[#8B5A03]" aria-hidden="true" />
                       <span>{t.impactLabel}</span>
                     </div>
                     <div className="mt-3 space-y-2.5">
@@ -109,7 +109,7 @@ export function ProblemSection({ locale }: { locale: Locale }) {
                           {locale === "ta" ? "பழைய நிலை" : "Unreviewed"}
                         </span>
                         <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-[#F8F2E7]">
-                          <div className="h-full w-4/5 rounded-full bg-[#420F1D]/70" />
+                          <div className="h-full w-4/5 rounded-full bg-[#7F5305]/70" />
                         </div>
                       </div>
                       <div className="flex items-center gap-3">

@@ -32,7 +32,7 @@ export function FloatingActions({ locale }: { locale: Locale }) {
             type="button"
             onClick={scrollToTop}
             aria-label={dict.floating.backToTopLabel}
-            className="anim-pop inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[#C49A45]/55 bg-[#FFFCF5] text-[#420F1D] shadow-lg transition-colors hover:bg-[#F8F2E7]"
+            className="anim-pop inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[#D5930F]/55 bg-[#FFFCF5] text-[#4A2F04] shadow-lg transition-colors hover:bg-[#F8F2E7]"
           >
             <ArrowUp className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -54,23 +54,23 @@ export function FloatingActions({ locale }: { locale: Locale }) {
         <button
           type="button"
           onClick={() => openModal({ preselectedService: "general_consultation" })}
-          className="group relative inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#C49A45]/60 bg-[#420F1D] px-4 py-3 text-xs font-semibold text-[#FFFCF5] shadow-[0_14px_30px_-10px_rgba(66,15,29,0.55)] transition-colors hover:bg-[#300B15]"
+          className="group relative inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#D5930F]/60 bg-[#7F5305] px-4 py-3 text-xs font-semibold text-[#FFFCF5] shadow-[0_14px_30px_-10px_rgba(74,47,4,0.55)] transition-colors hover:bg-[#5F3D03]"
         >
           <span className="btn-sheen-overlay" aria-hidden="true" />
-          <PhoneCall className="relative z-10 h-4 w-4 text-[#E7D1A2]" aria-hidden="true" />
+          <PhoneCall className="relative z-10 h-4 w-4 text-[#F9E29A]" aria-hidden="true" />
           <span className="relative z-10">{dict.floating.callbackLabel}</span>
         </button>
       </div>
 
       {/* Mobile Bottom Contact Action Bar */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#C49A45]/35 bg-[#FFFCF5] px-3 py-2.5 shadow-[0_-10px_28px_-14px_rgba(66,15,29,0.2)] md:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#D5930F]/35 bg-[#FFFCF5] px-3 py-2.5 shadow-[0_-10px_28px_-14px_rgba(74,47,4,0.2)] md:hidden">
         <div className="mx-auto flex max-w-md items-center gap-2">
           {phoneHref && (
             <a
               href={phoneHref}
-              className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border border-[#C49A45]/50 bg-[#F8F2E7] px-3 py-2.5 text-xs font-semibold text-[#420F1D]"
+              className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border border-[#D5930F]/50 bg-[#F8F2E7] px-3 py-2.5 text-xs font-semibold text-[#4A2F04]"
             >
-              <Phone className="h-3.5 w-3.5 text-[#855E13]" aria-hidden="true" />
+              <Phone className="h-3.5 w-3.5 text-[#8B5A03]" aria-hidden="true" />
               <span>{dict.floating.callLabel}</span>
             </a>
           )}
@@ -90,9 +90,9 @@ export function FloatingActions({ locale }: { locale: Locale }) {
           <button
             type="button"
             onClick={() => openModal({ preselectedService: "general_consultation" })}
-            className="inline-flex flex-[1.4] cursor-pointer items-center justify-center gap-1.5 rounded-full bg-[#420F1D] px-4 py-2.5 text-xs font-semibold text-[#FFFCF5] shadow-md"
+            className="inline-flex flex-[1.4] cursor-pointer items-center justify-center gap-1.5 rounded-full bg-[#7F5305] px-4 py-2.5 text-xs font-semibold text-[#FFFCF5] shadow-md"
           >
-            <PhoneCall className="h-3.5 w-3.5 text-[#E7D1A2]" aria-hidden="true" />
+            <PhoneCall className="h-3.5 w-3.5 text-[#F9E29A]" aria-hidden="true" />
             <span>{dict.floating.callbackLabel}</span>
           </button>
 
@@ -101,7 +101,7 @@ export function FloatingActions({ locale }: { locale: Locale }) {
               type="button"
               onClick={scrollToTop}
               aria-label={dict.floating.backToTopLabel}
-              className="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[#C49A45]/45 bg-[#F8F2E7] text-[#420F1D]"
+              className="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[#D5930F]/45 bg-[#F8F2E7] text-[#4A2F04]"
             >
               <ArrowUp className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -128,7 +128,7 @@ export function ToastViewport() {
                 ? "border-[#126E47]/35 bg-[#FFFCF5] text-[#126E47]"
                 : toast.tone === "warning"
                   ? "border-[#9A3412]/35 bg-[#FFFCF5] text-[#9A3412]"
-                  : "border-[#C49A45]/45 bg-[#FFFCF5] text-[#420F1D]"
+                  : "border-[#D5930F]/45 bg-[#FFFCF5] text-[#4A2F04]"
             }`}
           >
             <div>

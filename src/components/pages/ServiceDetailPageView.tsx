@@ -77,7 +77,7 @@ export function ServiceDetailPageView({
             {/* Overview & Who Benefits */}
             <div className="space-y-8 lg:col-span-7">
               <div>
-                <h2 className="font-serif text-3xl font-semibold text-[#420F1D]">
+                <h2 className="text-3xl font-semibold text-[#4A2F04]">
                   {content.overviewTitle}
                 </h2>
                 <div className="mt-4 space-y-4 text-base leading-relaxed text-[#5E5751]">
@@ -87,8 +87,8 @@ export function ServiceDetailPageView({
                 </div>
               </div>
 
-              <div className="rounded-3xl border border-[#C49A45]/35 bg-[#F8F2E7] p-6 sm:p-8">
-                <h3 className="font-serif text-2xl font-semibold text-[#420F1D]">
+              <div className="rounded-3xl border border-[#D5930F]/35 bg-[#F8F2E7] p-6 sm:p-8">
+                <h3 className="text-2xl font-semibold text-[#4A2F04]">
                   {content.whoBenefitsTitle}
                 </h3>
                 <ul className="mt-4 space-y-3">
@@ -110,17 +110,17 @@ export function ServiceDetailPageView({
 
             {/* Process Steps & Responsible Considerations */}
             <div className="space-y-6 lg:col-span-5">
-              <div className="rounded-3xl border border-[#C49A45]/45 bg-[#FFFCF5] p-6 shadow-sm sm:p-7">
-                <h3 className="font-serif text-2xl font-semibold text-[#420F1D]">
+              <div className="rounded-3xl border border-[#D5930F]/45 bg-[#FFFCF5] p-6 shadow-sm sm:p-7">
+                <h3 className="text-2xl font-semibold text-[#4A2F04]">
                   {content.processTitle}
                 </h3>
                 <div className="mt-5 space-y-4">
                   {content.processSteps.map((step, idx) => (
                     <div
                       key={step.title}
-                      className="rounded-2xl border border-[#C49A45]/25 bg-[#F8F2E7]/65 p-4"
+                      className="rounded-2xl border border-[#D5930F]/25 bg-[#F8F2E7]/65 p-4"
                     >
-                      <div className="text-xs font-bold uppercase tracking-wider text-[#855E13]">
+                      <div className="text-xs font-bold uppercase tracking-wider text-[#8B5A03]">
                         0{idx + 1} · {step.title}
                       </div>
                       <p className="mt-1.5 text-xs leading-relaxed text-[#5E5751] sm:text-sm">
@@ -131,9 +131,9 @@ export function ServiceDetailPageView({
                 </div>
               </div>
 
-              <div className="rounded-3xl border border-[#420F1D]/20 bg-[#F8F2E7] p-6">
-                <div className="flex items-center gap-2 text-sm font-bold text-[#420F1D]">
-                  <AlertCircle className="h-4 w-4 text-[#855E13]" aria-hidden="true" />
+              <div className="rounded-3xl border border-[#7F5305]/20 bg-[#F8F2E7] p-6">
+                <div className="flex items-center gap-2 text-sm font-bold text-[#4A2F04]">
+                  <AlertCircle className="h-4 w-4 text-[#8B5A03]" aria-hidden="true" />
                   <span>{content.considerationsTitle}</span>
                 </div>
                 <ul className="mt-3 space-y-2.5 text-xs leading-relaxed text-[#5E5751]">

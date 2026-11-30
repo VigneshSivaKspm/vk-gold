@@ -10,7 +10,7 @@ export function BenefitCalculatorSection({ locale }: { locale: Locale }) {
   return (
     <section
       id="calculator"
-      className="relative scroll-mt-24 border-y border-[#C49A45]/25 bg-[#F8F2E7] py-16 sm:py-20 lg:py-24"
+      className="relative scroll-mt-24 border-y border-[#D5930F]/25 bg-[#F8F2E7] py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -18,7 +18,7 @@ export function BenefitCalculatorSection({ locale }: { locale: Locale }) {
           title={t.heading}
           description={t.intro}
           badgeSlot={
-            <span className="rounded-full border border-[#855E13]/35 bg-[#FFFCF5] px-3 py-1 text-xs font-semibold text-[#855E13]">
+            <span className="rounded-full border border-[#8B5A03]/35 bg-[#FFFCF5] px-3 py-1 text-xs font-semibold text-[#8B5A03]">
               {t.illustrativeBadge}
             </span>
           }

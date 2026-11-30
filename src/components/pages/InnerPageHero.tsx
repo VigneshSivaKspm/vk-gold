@@ -60,7 +60,7 @@ export function InnerPageHero({
   ];
 
   return (
-    <section className="relative overflow-hidden border-b border-[#C49A45]/25 bg-gradient-to-b from-[#F8F2E7] to-[#FFFCF5] py-12 sm:py-16 lg:py-20">
+    <section className="relative overflow-hidden border-b border-[#D5930F]/25 bg-gradient-to-b from-[#F8F2E7] to-[#FFFCF5] py-12 sm:py-16 lg:py-20">
       <BreadcrumbSchema items={schemaItems} />
       <AmbientBackground variant="contour" />
 
@@ -68,12 +68,12 @@ export function InnerPageHero({
         <Breadcrumbs items={crumbs} />
 
         <div className="max-w-3xl">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#C49A45]/45 bg-[#FFFCF5] px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#420F1D]">
-            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#C49A45]" />
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#D5930F]/45 bg-[#FFFCF5] px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#4A2F04]">
+            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#D5930F]" />
             {eyebrow}
           </span>
 
-          <h1 className="mt-4 font-serif text-3xl font-semibold tracking-tight text-[#420F1D] sm:text-4xl lg:text-5xl">
+          <h1 className="mt-4 text-balance text-3xl font-semibold tracking-tight text-[#4A2F04] sm:text-4xl lg:text-5xl">
             {title}
           </h1>
 
