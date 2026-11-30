@@ -13,29 +13,23 @@ export function VkGoldLogo({
   size = "md",
 }: VkGoldLogoProps) {
   const isLightInk = variant === "light-ink";
-  const boxSize = size === "sm" ? "h-9 w-9" : size === "lg" ? "h-12 w-12" : "h-10 w-10";
+  const markSize = size === "sm" ? "h-11 w-11" : size === "lg" ? "h-16 w-16" : "h-14 w-14";
   const titleSize =
     size === "sm" ? "text-lg" : size === "lg" ? "text-2xl" : "text-xl";
 
   return (
-    <span className="inline-flex items-center gap-2.5 select-none sm:gap-3">
-      {/* Protective Vault Shield + Bullion Emblem */}
-      <span
-        className={`relative flex ${boxSize} shrink-0 items-center justify-center rounded-xl border transition-transform duration-300 group-hover:scale-105 ${
-          isLightInk
-            ? "border-[#F9E29A]/45 bg-[#2E1D02] shadow-md"
-            : "border-[#D5930F]/55 bg-gradient-to-br from-[#7F5305] to-[#2E1D02] shadow-[0_8px_20px_-6px_rgba(74,47,4,0.45)]"
+    <span className="inline-flex items-center gap-2 select-none sm:gap-2.5">
+      {/* Logo only, with no frame. The artwork has an off-white background: on light
+          surfaces it is lifted to pure white and multiplied away. */}
+      <img
+        src="/logo/apple-touch-icon.png"
+        alt=""
+        width={180}
+        height={180}
+        className={`${markSize} shrink-0 object-contain transition-transform duration-300 group-hover:scale-105 ${
+          isLightInk ? "rounded-xl" : "mix-blend-multiply brightness-[1.02]"
         }`}
-      >
-        <img
-          src="/logo/favicon-32x32.png"
-          alt=""
-          aria-hidden="true"
-          width={24}
-          height={24}
-          className="h-6 w-6 object-contain"
-        />
-      </span>
+      />
 
       <span className="flex flex-col leading-none">
         <span
