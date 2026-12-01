@@ -5,7 +5,7 @@
 - **Framework**: Vite + React 19 + React Router 7 with static route prerendering (`scripts/prerender.mjs`) and a Node production server (`server/index.ts` → `dist-server/index.js`)
 - **Styling & Theme**: Tailwind CSS v4 configured with VK GOLD's light-theme editorial palette (`#FFFCF5` Ivory White, `#F8F2E7` Warm Cream, `#4A2F04` / `#7F5305` Deep Bronze, `#D5930F` Premium Gold, `#F9E29A` Champagne Gold, `#201C1A` Charcoal)
 - **Self-Hosted Fonts**: `@fontsource/plus-jakarta-sans`
-- **Routing & SEO**: English static/SSR routes (`/`, `/about`, `/services`, `/services/gold-loan-redemption`, `/services/gold-loan-re-pledging`, `/services/gold-loan-transfer-assistance`, `/how-it-works`, `/calculator`, `/faq`, `/contact`, `/privacy-policy`, `/terms-and-conditions`) plus prerendered `/404.html`, `/sitemap.xml`, and `/robots.txt`
+- **Routing & SEO**: English static/SSR routes (`/`, `/about`, `/services`, `/services/gold-loan-redemption`, `/services/gold-loan-re-pledging`, `/services/gold-loan-transfer-assistance`, `/how-it-works`, `/calculator`, `/faq`, `/contact`, `/privacy-policy`, `/terms-and-conditions`) plus prerendered `/404.html`, a generated `/sitemap.xml`, and a static `public/robots.txt`
 
 ---
 
@@ -21,7 +21,7 @@ cp .env.example .env.local
 
 Unset variables cleanly omit unverified UI actions (for example, the floating WhatsApp action is hidden until `VITE_WHATSAPP_NUMBER` is set):
 
-- `VITE_SITE_URL`: Canonical origin (default `https://www.vkgold.com`)
+- `VITE_SITE_URL`: Canonical origin (default `https://vkgold.in`; if you change it, also update the `Sitemap:` line in `public/robots.txt`)
 - `VITE_CONTACT_PHONE`: Verified phone number (e.g., `+91 9XXXXXXXXX`)
 - `VITE_WHATSAPP_NUMBER`: Verified WhatsApp number with country code (e.g., `919XXXXXXXXX`)
 - `VITE_CONTACT_EMAIL`: Verified enquiry email address

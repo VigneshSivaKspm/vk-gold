@@ -1,5 +1,4 @@
-import { getDictionary } from "@/i18n";
-import { FaqSchema, OrganizationSchema } from "@/components/seo/StructuredData";
+import { OrganizationSchema, WebSiteSchema } from "@/components/seo/StructuredData";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { TrustStripSection } from "@/components/sections/TrustStripSection";
 import { ProblemSection } from "@/components/sections/ProblemSection";
@@ -16,12 +15,10 @@ import { FinalCtaSection } from "@/components/sections/FinalCtaSection";
 import type { Locale } from "@/types";
 
 export function HomePageView({ locale }: { locale: Locale }) {
-  const dict = getDictionary(locale);
-
   return (
     <>
       <OrganizationSchema locale={locale} />
-      <FaqSchema items={dict.home.faq.items} />
+      <WebSiteSchema />
 
       <HeroSection locale={locale} />
       <TrustStripSection locale={locale} />

@@ -6,7 +6,7 @@ import { getMetadataForPath } from "@/lib/page-metadata";
 import { getAllRouteKeys, getLocalizedPath } from "@/lib/routes";
 import { renderHeadHtml } from "@/lib/seo";
 
-export { renderRobots, renderSitemap } from "@/seo/site-files";
+export { renderSitemap } from "@/seo/site-files";
 
 export const NOT_FOUND_PATH = "/404";
 

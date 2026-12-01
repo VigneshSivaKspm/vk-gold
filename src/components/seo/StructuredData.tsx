@@ -1,5 +1,6 @@
 import { brandConfig } from "@/config/brand";
 import { getDictionary } from "@/i18n";
+import { LOGO_PATH } from "@/lib/seo";
 import type { Locale } from "@/types";
 
 interface JsonLdProps {
@@ -29,7 +30,9 @@ export function OrganizationSchema({ locale }: { locale: Locale }) {
     "@context": "https://schema.org",
     "@type": "FinancialService",
     name: brandConfig.brandName,
-    url: brandConfig.siteUrl,
+    url: `${brandConfig.siteUrl}/`,
+    logo: `${brandConfig.siteUrl}${LOGO_PATH}`,
+    image: `${brandConfig.siteUrl}${LOGO_PATH}`,
     description: dict.seo.organizationDescription,
     ...(brandConfig.phone ? { telephone: brandConfig.phone } : {}),
     ...(brandConfig.email ? { email: brandConfig.email } : {}),
@@ -42,6 +45,19 @@ export function OrganizationSchema({ locale }: { locale: Locale }) {
           })),
         }
       : {}),
+  };
+
+  return <JsonLdScript data={data} />;
+}
+
+/** Tells search engines which site name to show in results. */
+export function WebSiteSchema() {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: brandConfig.brandName,
+    url: `${brandConfig.siteUrl}/`,
+    inLanguage: "en-IN",
   };
 
   return <JsonLdScript data={data} />;

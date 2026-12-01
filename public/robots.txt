@@ -1,0 +1,6 @@
+# robots.txt for https://vkgold.in
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://vkgold.in/sitemap.xml

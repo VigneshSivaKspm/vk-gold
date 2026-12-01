@@ -683,7 +683,7 @@ export const enDictionary: SiteDictionary = {
   },
   pages: {
     about: {
-      seoTitle: "About VK GOLD | Gold Loan Redemption & Re-Pledging Specialists",
+      seoTitle: "About VK GOLD | Gold Loan Redemption Specialists",
       seoDescription:
         "Learn how VK GOLD helps borrowers redeem pledged gold, explore revaluation, and transition onto clearer gold loan terms without selling family ornaments.",
       hero: {
@@ -744,7 +744,7 @@ export const enDictionary: SiteDictionary = {
       ],
     },
     servicesOverview: {
-      seoTitle: "Our Services | Gold Loan Redemption, Re-Pledging & Transfer Assistance",
+      seoTitle: "Gold Loan Services: Redemption & Re-Pledging | VK GOLD",
       seoDescription:
         "Explore VK GOLD's dedicated services for pledged gold: redemption support, re-pledging guidance, loan transfer assistance, revaluation, and interest comparison.",
       hero: {
@@ -945,7 +945,7 @@ export const enDictionary: SiteDictionary = {
       ],
     },
     howItWorksPage: {
-      seoTitle: "How It Works | Step-by-Step Gold Loan Redemption Guide | VK GOLD",
+      seoTitle: "How Gold Loan Redemption Works: 6 Steps | VK GOLD",
       seoDescription:
         "Walk through the 6-step VK GOLD redemption and re-pledging journey, preparation checklist, and privacy safeguards.",
       hero: {

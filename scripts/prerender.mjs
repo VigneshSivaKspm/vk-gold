@@ -7,7 +7,7 @@ const root = path.resolve(import.meta.dirname, "..");
 const distDir = path.join(root, "dist");
 const ssrDir = path.join(root, "dist-ssr");
 
-const { render, getPrerenderPaths, renderRobots, renderSitemap, NOT_FOUND_PATH } = await import(
+const { render, getPrerenderPaths, renderSitemap, NOT_FOUND_PATH } = await import(
   pathToFileURL(path.join(ssrDir, "entry-server.js")).href
 );
 
@@ -30,7 +30,6 @@ for (const url of paths) {
 
 await writeFile(path.join(distDir, "404.html"), toDocument(NOT_FOUND_PATH));
 await writeFile(path.join(distDir, "sitemap.xml"), renderSitemap());
-await writeFile(path.join(distDir, "robots.txt"), renderRobots());
 await rm(ssrDir, { recursive: true, force: true });
 
-console.log(`Prerendered ${paths.length} pages + 404, sitemap.xml and robots.txt`);
+console.log(`Prerendered ${paths.length} pages + 404, sitemap.xml`);

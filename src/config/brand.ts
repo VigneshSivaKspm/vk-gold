@@ -16,7 +16,7 @@ function parseLocationList(value: string | undefined): string[] {
 }
 
 function normalizeSiteUrl(value: string | undefined): string {
-  const cleaned = cleanEnvValue(value) ?? "https://www.vkgold.com";
+  const cleaned = cleanEnvValue(value) ?? "https://vkgold.in";
   return cleaned.endsWith("/") ? cleaned.slice(0, -1) : cleaned;
 }
 

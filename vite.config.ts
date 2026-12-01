@@ -25,8 +25,27 @@ function enquiryApiDevPlugin(): Plugin {
   };
 }
 
+/** Serves /sitemap.xml in development; the build writes the same output to dist/. */
+function sitemapDevPlugin(): Plugin {
+  return {
+    name: "vk-gold-sitemap",
+    apply: "serve",
+    configureServer(server) {
+      server.middlewares.use("/sitemap.xml", (_req, res, next) => {
+        server
+          .ssrLoadModule("/src/seo/site-files.ts")
+          .then((mod) => {
+            res.setHeader("Content-Type", "application/xml; charset=utf-8");
+            res.end(mod.renderSitemap());
+          })
+          .catch(next);
+      });
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), enquiryApiDevPlugin()],
+  plugins: [react(), tailwindcss(), enquiryApiDevPlugin(), sitemapDevPlugin()],
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "./src"),

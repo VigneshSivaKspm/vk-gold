@@ -62,7 +62,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               {dict.footer.description}
             </p>
             <p className="mt-4 text-xs font-medium text-[#8B5A03]">
-              www.vkgold.com
+              vkgold.in
             </p>
           </div>
 
