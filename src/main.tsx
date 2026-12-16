@@ -16,7 +16,7 @@ const app = (
   </StrictMode>
 );
 
-// Production pages are prerendered; the dev server serves an empty shell.
+// Production page are prerendered; the dev server serves an empty shell.
 if (container.firstElementChild) {
   hydrateRoot(container, app);
 } else {
